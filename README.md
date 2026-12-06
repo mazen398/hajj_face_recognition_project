@@ -9,6 +9,8 @@ recognition: upload a photo, the platform matches it against the reference
 photos and returns the identity, the matched reference photo and a confidence
 score from the chosen algorithm.
 
+![AMAN walkthrough](docs/aman-walkthrough.gif)
+
 ### Run it on your laptop
 
 You need three things:
