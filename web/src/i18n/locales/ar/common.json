@@ -1,0 +1,94 @@
+{
+  "brand": {
+    "name": "أمان",
+    "secondaryName": "AMAN",
+    "tagline": "التعرف على الوجوه لخدمة ضيوف الرحمن",
+    "organisation": "وزارة الحج والعمرة",
+    "logoPlaceholder": "الشعار"
+  },
+  "nav": {
+    "recognition": "التعرف على الوجوه",
+    "operations": "العمليات · نموذج تجريبي",
+    "identify": "التعرف على حاج",
+    "gallery": "الصور المرجعية",
+    "performance": "أداء الخوارزميات",
+    "control": "مركز التحكم",
+    "reports": "التقارير",
+    "assistant": "المساعد",
+    "toggleSidebar": "إظهار أو إخفاء القائمة الجانبية"
+  },
+  "language": {
+    "label": "اللغة",
+    "switchTo": "تغيير اللغة"
+  },
+  "engine": {
+    "title": "محرك التعرف",
+    "unreachable": "تعذر الاتصال عبر المنفذ 8000",
+    "connecting": "جارٍ الاتصال…",
+    "ready": "جاهز",
+    "error": "خطأ"
+  },
+  "dataset": {
+    "dataset1": {
+      "label": "مجموعة التسجيل المضبوطة",
+      "description": "Extended Yale B: وجوه أمامية مصورة في إضاءة مضبوطة ومتغيرة."
+    },
+    "dataset2": {
+      "label": "مجموعة الصور الواقعية",
+      "description": "Pins Face Recognition: صور غير مقيدة تتفاوت فيها الوضعية والإضاءة وتعابير الوجه."
+    },
+    "picker": "المجموعة المرجعية",
+    "identities": "{{count}} هوية",
+    "preparing": "قيد التجهيز"
+  },
+  "stage": {
+    "waiting": "في انتظار البدء",
+    "reading": "قراءة الصور المرجعية",
+    "preprocessing": "المعالجة الأولية للصور المرجعية",
+    "training": "تدريب {{model}}",
+    "evaluatingLbph": "تقييم LBPH على الصور المستبعدة من التدريب",
+    "ready": "جاهز",
+    "failed": "فشل"
+  },
+  "model": {
+    "picker": "الخوارزمية",
+    "compareAll": "مقارنة الخوارزميات الثلاث",
+    "accurate": "دقة {{value}}",
+    "pca_knn": {
+      "label": "PCA + KNN",
+      "description": "الوجوه الذاتية (Eigenfaces): يحتفظ PCA بنسبة 95% من التباين، ثم يصوّت أقرب 5 جيران بوزن يتناسب مع المسافة."
+    },
+    "pca_lda_knn": {
+      "label": "PCA + LDA + KNN",
+      "description": "وجوه فيشر (Fisherfaces): PCA ثم LDA للفصل بين الهويات، ثم تصويت أقرب 5 جيران الموزون نفسه."
+    },
+    "lbph": {
+      "label": "LBPH",
+      "description": "مدرجات الأنماط الثنائية المحلية: مدرجات تكرارية للنسيج على شبكة 8 × 8 تُقارن بمسافة مربع كاي."
+    }
+  },
+  "verdict": {
+    "match": "مطابقة",
+    "review": "تحتاج إلى مراجعة",
+    "no_match": "لا توجد مطابقة موثوقة"
+  },
+  "rawMetric": {
+    "vote_share": "حصة التصويت",
+    "chi_square_distance": "مسافة مربع كاي"
+  },
+  "identity": {
+    "subject": "الشخص {{number}}"
+  },
+  "demo": {
+    "simulated": "بيانات محاكاة",
+    "fictionalRecord": "سجل افتراضي"
+  },
+  "units": {
+    "ms": "{{value}} م.ث",
+    "msShort": "م.ث"
+  },
+  "notifications": "الإشعارات",
+  "errors": {
+    "unreachable": "تعذر الوصول إلى خدمة التعرف. هل تعمل الواجهة البرمجية على المنفذ 8000؟"
+  }
+}

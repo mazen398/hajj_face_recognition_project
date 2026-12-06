@@ -5,5 +5,11 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 
-# Datasets are large and personal; keep them out of version control.
-datasets/*/*/
+
+# Web platform
+server/.cache/
+node_modules/
+web/dist/
+
+# Shareable zips are made from this folder, not stored in it
+*.zip

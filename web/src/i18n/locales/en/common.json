@@ -1,0 +1,94 @@
+{
+  "brand": {
+    "name": "AMAN",
+    "secondaryName": "أمان",
+    "tagline": "Facial recognition for pilgrim services",
+    "organisation": "Ministry of Hajj and Umrah",
+    "logoPlaceholder": "Logo"
+  },
+  "nav": {
+    "recognition": "Recognition",
+    "operations": "Operations · proof of concept",
+    "identify": "Identify",
+    "gallery": "Reference gallery",
+    "performance": "Algorithm performance",
+    "control": "Control center",
+    "reports": "Reports",
+    "assistant": "Assistant",
+    "toggleSidebar": "Toggle sidebar"
+  },
+  "language": {
+    "label": "Language",
+    "switchTo": "Switch language"
+  },
+  "engine": {
+    "title": "Recognition engine",
+    "unreachable": "Not reachable on port 8000",
+    "connecting": "Connecting…",
+    "ready": "ready",
+    "error": "error"
+  },
+  "dataset": {
+    "dataset1": {
+      "label": "Controlled enrolment set",
+      "description": "Extended Yale B: frontal faces captured under controlled, varying lighting."
+    },
+    "dataset2": {
+      "label": "In-the-wild set",
+      "description": "Pins Face Recognition: unconstrained photos with varied pose, lighting and expression."
+    },
+    "picker": "Reference set",
+    "identities": "{{count}} identities",
+    "preparing": "preparing"
+  },
+  "stage": {
+    "waiting": "Waiting to start",
+    "reading": "Reading reference photos",
+    "preprocessing": "Preprocessing reference photos",
+    "training": "Training {{model}}",
+    "evaluatingLbph": "Evaluating LBPH on held-out photos",
+    "ready": "Ready",
+    "failed": "Failed"
+  },
+  "model": {
+    "picker": "Algorithm",
+    "compareAll": "Compare all three algorithms",
+    "accurate": "{{value}} accurate",
+    "pca_knn": {
+      "label": "PCA + KNN",
+      "description": "Eigenfaces: PCA keeps 95% of the variance, then 5 nearest neighbours vote, weighted by distance."
+    },
+    "pca_lda_knn": {
+      "label": "PCA + LDA + KNN",
+      "description": "Fisherfaces: PCA, then LDA separates identities, then the same weighted 5-neighbour vote."
+    },
+    "lbph": {
+      "label": "LBPH",
+      "description": "Local Binary Pattern Histograms: texture histograms over an 8 x 8 grid, compared by chi-square distance."
+    }
+  },
+  "verdict": {
+    "match": "Match",
+    "review": "Needs review",
+    "no_match": "No reliable match"
+  },
+  "rawMetric": {
+    "vote_share": "Vote share",
+    "chi_square_distance": "Chi-square distance"
+  },
+  "identity": {
+    "subject": "Subject {{number}}"
+  },
+  "demo": {
+    "simulated": "Simulated data",
+    "fictionalRecord": "Fictional record"
+  },
+  "units": {
+    "ms": "{{value}} ms",
+    "msShort": "ms"
+  },
+  "notifications": "Notifications",
+  "errors": {
+    "unreachable": "The recognition service is not reachable. Is the API running on port 8000?"
+  }
+}

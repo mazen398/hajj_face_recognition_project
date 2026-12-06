@@ -1,0 +1,146 @@
+{
+  "page": {
+    "description": "The enrolled identities that every probe photo is matched against, with the measured accuracy of each model per identity.",
+    "identitiesRegion": "Enrolled identities",
+    "loadFailed": {
+      "title": "The reference sets could not be loaded",
+      "notListed": "The recognition service did not list this reference set.",
+      "body": "{{message}} The page retries every few seconds."
+    },
+    "footnote": "The bars on each card are held-out accuracy per model: the share of that identity's unseen photos the model assigned to the right person. The models always answer with the nearest enrolled identity, also for a person who is not in this gallery, so a low confidence score is the only sign of a stranger."
+  },
+  "errors": {
+    "preparing": "{{dataset}} is still being prepared: {{stage}}"
+  },
+  "build": {
+    "status": {
+      "pending": "Waiting to start",
+      "loading": "Reading photos from disk",
+      "training": "Training and evaluating the models",
+      "fallback": "Preparing"
+    },
+    "failed": {
+      "title": "{{dataset}} could not be prepared",
+      "noMessage": "The recognition service reported an error without a message.",
+      "hint": "Check that the photos are in the datasets folder, then restart the recognition service. You can switch to the other reference set in the meantime."
+    },
+    "title": "{{dataset}} is being prepared",
+    "body": "Current stage: <stage>{{stage}}</stage>, {{progress}}% complete. The gallery appears here as soon as the three models are trained. The larger set takes several minutes after the service starts.",
+    "starting": "Starting",
+    "progressLabel": "Build progress for {{dataset}}"
+  },
+  "summary": {
+    "enrolled": {
+      "label": "Enrolled identities",
+      "note": "Every probe is assigned to one of these"
+    },
+    "reference": {
+      "label": "Reference photos",
+      "note_one": "About {{count}} per identity, used to train the models",
+      "note_other": "About {{count}} per identity, used to train the models"
+    },
+    "heldOut": {
+      "label": "Held-out photos",
+      "noteBest": "Never seen in training. {{model}} gets {{accuracy}} of them right",
+      "note": "Never seen in training, used to measure accuracy"
+    },
+    "size": {
+      "label": "Image size the models use",
+      "note_one": "Each photo is reduced to grayscale, {{value}} pixel values",
+      "note_other": "Each photo is reduced to grayscale, {{value}} pixel values",
+      "unit": "px"
+    }
+  },
+  "toolbar": {
+    "searchPlaceholder": "Search by name or identity id",
+    "searchLabel": "Search identities",
+    "clearSearch": "Clear search",
+    "searching": "Searching",
+    "count_one": "<n>{{matching}}</n> of <n>{{enrolled}}</n> identities",
+    "count_other": "<n>{{matching}}</n> of <n>{{enrolled}}</n> identities",
+    "rankedBy": "Ranked by held-out accuracy under {{model}}",
+    "sort": "Sort",
+    "sortOptions": {
+      "name": "Name",
+      "photos": "Most photos",
+      "hardest": "Hardest to recognise",
+      "easiest": "Easiest to recognise"
+    }
+  },
+  "card": {
+    "photoAlt": "Reference photo of {{name}}",
+    "open": "Open {{name}}",
+    "counts": "{{reference}} reference / {{heldOut}} held-out"
+  },
+  "accuracy": {
+    "notMeasured": "n/a",
+    "notMeasuredShort": "n/a"
+  },
+  "grid": {
+    "loadFailed": "The identity list could not be loaded",
+    "retrying": "Retrying",
+    "tryAgain": "Try again",
+    "loading": "Loading identities",
+    "emptySearch": {
+      "title": "No enrolled identity matches \"{{search}}\"",
+      "body": "The search looks at display names and identity ids in the selected reference set only."
+    },
+    "empty": {
+      "title": "This reference set has no enrolled identities",
+      "body": "Add photo folders to the dataset and restart the recognition service."
+    },
+    "clearSearch": "Clear search",
+    "showing_one": "Showing {{shown}} of {{count}} identity",
+    "showing_other": "Showing {{shown}} of {{count}} identities",
+    "showingMatching_one": "Showing {{shown}} of {{count}} matching identity",
+    "showingMatching_other": "Showing {{shown}} of {{count}} matching identities",
+    "showMore_one": "Show {{count}} more",
+    "showMore_other": "Show {{count}} more"
+  },
+  "record": {
+    "heading": "How recognisable is this identity",
+    "intro_one": "Share of this identity's {{count}} held-out photo that each model assigned to the right person.",
+    "intro_other": "Share of this identity's {{count}} held-out photos that each model assigned to the right person.",
+    "best": "best",
+    "barLabel": "{{model}} held-out accuracy for this identity",
+    "wholeSet": "Whole set: {{value}}",
+    "service": {
+      "heading": "Service record",
+      "intro": "Shows what a confirmed match would bring up. It is generated from the identity id and says nothing about the person in the photos.",
+      "fields": {
+        "permitNumber": "Permit number",
+        "campaign": "Campaign",
+        "camp": "Camp",
+        "jamaratSlot": "Jamarat slot",
+        "mobility": "Mobility"
+      }
+    }
+  },
+  "sheet": {
+    "close": "Close",
+    "eyebrow": "Enrolled identity · {{dataset}}",
+    "description": "id <id>{{identity}}</id> · {{reference}} reference · {{heldOut}} held-out",
+    "photosRegion": "Photos",
+    "loadFailed": "The photos of {{name}} could not be loaded",
+    "loadingPhotos": "Loading photos",
+    "tabs": {
+      "heldOut": "Held-out photos",
+      "reference": "Reference photos"
+    },
+    "heldOutIntro": "Never seen in training, so each one is a fair test. \"Use as probe\" opens the Identify page and matches the photo against the reference gallery.",
+    "referenceIntro": "The enrolled photos the three models were trained on. Probes are compared against these."
+  },
+  "photos": {
+    "alt": {
+      "reference": "Reference photo {{index}} of {{name}}",
+      "heldOut": "Held-out photo {{index}} of {{name}}"
+    },
+    "useAsProbe": "Use as probe",
+    "useAsProbeLabel": "Use held-out photo {{index}} of {{name}} as probe",
+    "emptyReference": "This identity has no reference photos.",
+    "emptyHeldOut": "No photos of this identity were held out, so its accuracy is not measured.",
+    "showing": "Showing {{shown}} of {{total}}",
+    "showMore_one": "Show {{count}} more",
+    "showMore_other": "Show {{count}} more"
+  }
+}

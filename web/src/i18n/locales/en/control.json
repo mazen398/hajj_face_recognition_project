@@ -1,0 +1,206 @@
+{
+  "page": {
+    "description": "Crowd figures, checkpoints and alerts on this page are simulated to show how recognition results would feed crowd management. Only the recognition log panel is real.",
+    "pause": "Pause simulation",
+    "resume": "Resume simulation",
+    "zoneFilter": "Filtered to zone <name>{{name}}</name>",
+    "clearFilter": "Clear filter"
+  },
+  "status": {
+    "zone": {
+      "normal": "Normal",
+      "elevated": "Elevated",
+      "critical": "Critical"
+    },
+    "checkpoint": {
+      "online": "Online",
+      "degraded": "Degraded",
+      "offline": "Offline"
+    }
+  },
+  "shared": {
+    "verdictSplit": "{{match}} match, {{review}} needs review, {{noMatch}} no reliable match",
+    "capacityShare": "{{value}} of safe capacity",
+    "noZones": "The simulation returned no zones."
+  },
+  "kpi": {
+    "ariaLabel": "Simulated headline figures",
+    "pilgrims": {
+      "label": "Pilgrims on site",
+      "note_one": "Head count across {{count}} monitored zone",
+      "note_other": "Head count across {{count}} monitored zones"
+    },
+    "screened": {
+      "label": "Faces screened today",
+      "note": "<value>{{value}}</value> ended in a match verdict"
+    },
+    "online": {
+      "label": "Checkpoints online",
+      "ofTotal": "of {{total}}",
+      "allReporting": "All recognition gates reporting",
+      "exceptions": "{{degraded}} degraded, {{offline}} offline"
+    },
+    "alerts": {
+      "label": "Open alerts",
+      "critical_one": "{{count}} critical, awaiting resolution",
+      "critical_other": "{{count}} critical, awaiting resolution",
+      "noneCritical": "None at critical severity"
+    },
+    "threshold": {
+      "label": "Zones above threshold",
+      "note": "{{normal}} of {{total}} zones at normal density",
+      "critical": "critical",
+      "elevated": "elevated"
+    }
+  },
+  "map": {
+    "eyebrow": "Holy sites",
+    "title": "Site map",
+    "descriptionRunning": "Zone markers update every 4 seconds. Select a marker to inspect a zone and filter the checkpoint table and alert feed.",
+    "descriptionPaused": "Simulation paused. Figures are frozen until you resume.",
+    "routeLabel": "Schematic of the pilgrim route from Makkah through Mina and Muzdalifah to Arafat",
+    "markerLabel": "{{name}}, {{status}} density, {{density}} people per square metre",
+    "densityValue": "{{value}} /m²",
+    "notToScale": "Schematic, not to scale",
+    "legend": {
+      "normal": "Normal, below {{value}} people/m²",
+      "elevated": "Elevated, {{from}} to {{to}}",
+      "critical": "Critical, {{value}} and above",
+      "markerSize": "Marker size: share of safe capacity in use",
+      "route": "Main pilgrim route"
+    }
+  },
+  "zoneDetail": {
+    "selected": "Selected zone · {{site}}",
+    "densest": "Highest density now · {{site}}",
+    "clear": "Clear zone selection",
+    "occupancy": "Occupancy",
+    "ofCapacity": "of {{capacity}} people",
+    "occupancyLabel": "{{name}} occupancy, {{value}} of safe capacity",
+    "density": "Density",
+    "densityUnit": "people/m²",
+    "densityLabel": "Density {{density}} people per square metre. Elevated from {{elevated}}, critical from {{critical}}.",
+    "inflow": "Inflow",
+    "outflow": "Outflow",
+    "netFlow": "Net flow",
+    "perMin": "per min",
+    "trend": "15-minute trend",
+    "people": "people",
+    "noCheckpoint": "No face-recognition checkpoint in this zone.",
+    "checkpointsHere": "Face-recognition checkpoints here: <ids>{{ids}}</ids>.",
+    "filtered": "The checkpoint table and alert feed below are filtered to this zone.",
+    "selectHint": "Select a marker to filter the checkpoint table and alert feed."
+  },
+  "alerts": {
+    "eyebrow": "Alerts",
+    "title": "Alert feed",
+    "filterLabel": "Alert status filter",
+    "filter": {
+      "open": "Open",
+      "all": "All"
+    },
+    "kind": {
+      "density": "Density",
+      "recognition": "Recognition",
+      "equipment": "Equipment",
+      "welfare": "Welfare"
+    },
+    "severity": {
+      "info": "Info",
+      "warning": "Warning",
+      "critical": "Critical"
+    },
+    "state": {
+      "open": "Open",
+      "acknowledged": "Acknowledged",
+      "resolved": "Resolved"
+    },
+    "minutesAgo_one": "{{count}} min ago",
+    "minutesAgo_other": "{{count}} min ago",
+    "empty": {
+      "open": "No open alerts. Switch to All to see resolved ones.",
+      "openForZone": "No open alerts for {{zone}}. Switch to All to see resolved ones.",
+      "all": "No alerts in the simulated log.",
+      "allForZone": "No alerts for {{zone}} in the simulated log."
+    }
+  },
+  "recognitions": {
+    "eyebrow": "Real data · recognition API",
+    "title": "Recognitions on this platform",
+    "description": "Actual results from the recognition models, newest first, refreshed every 5 seconds. Not part of the simulation. Confidence is the calibrated probability that the top match is correct.",
+    "logged_one": "{{count}} logged",
+    "logged_other": "{{count}} logged",
+    "unavailable": "Unavailable",
+    "loading": "Loading",
+    "loadingLabel": "Loading recognition log",
+    "probeAlt": "Probe photo matched to {{name}}",
+    "noThumbnail": "No probe thumbnail stored",
+    "confidenceTitle": "Calibrated confidence that the top match is correct",
+    "error": {
+      "title": "The recognition log could not be loaded.",
+      "noAnswer": "The recognition API on port 8000 did not answer.",
+      "preparing": "The reference set is still being prepared. Try again shortly."
+    },
+    "retry": "Retry",
+    "retrying": "Retrying",
+    "empty": {
+      "title": "No recognitions logged yet",
+      "body": "Identify a photo against the reference gallery and the result will appear here within 5 seconds.",
+      "action": "Go to Identify"
+    },
+    "stale": "The last refresh failed, so this list may be out of date. Retrying every 5 seconds."
+  },
+  "zones": {
+    "eyebrow": "Crowd density",
+    "title": "Zones",
+    "description": "Safe capacity is defined as 4.5 people per square metre. Select a zone name to focus it on the map.",
+    "head": {
+      "zone": "Zone",
+      "site": "Site",
+      "occupancy": "Occupancy / safe capacity",
+      "density": "People/m²",
+      "trend": "15-min trend",
+      "status": "Status"
+    },
+    "select": "Select this zone",
+    "clearSelection": "Clear selection"
+  },
+  "checkpoints": {
+    "eyebrow": "Face recognition",
+    "title": "Checkpoints",
+    "description": "Gates where pilgrims would be screened against the reference gallery, each running one of the platform's three algorithms.",
+    "head": {
+      "checkpoint": "Checkpoint",
+      "status": "Status",
+      "lanes": "Lanes",
+      "throughput": "Faces/min",
+      "verdictSplit": "Verdict split, %",
+      "inReview": "In review",
+      "latency": "Latency",
+      "latencyMedian": "Latency, median",
+      "latencyTitle": "Median recognition time per face"
+    },
+    "lanes_one": "{{count}} lane",
+    "lanes_other": "{{count}} lanes",
+    "offlineNote": "No screenings while offline",
+    "empty": "The simulation returned no checkpoints.",
+    "emptyForZone": "No face-recognition checkpoint is deployed in {{zone}}."
+  },
+  "flow": {
+    "eyebrow": "Today, 00:00 to 23:00",
+    "title": "Hourly flow",
+    "empty": "The simulation returned no hourly flow.",
+    "thousands_one": "{{count}}k",
+    "thousands_other": "{{count}}k",
+    "entries": "Entries",
+    "exits": "Exits",
+    "movement": {
+      "title": "Entries and exits per hour",
+      "note": "People crossing zone boundaries, all sites. Busiest hour {{hour}} with {{entries}} entries."
+    },
+    "screening": {
+      "title": "Faces screened per hour, by verdict",
+      "note": "Bar height is faces screened at checkpoints. {{screened}} screened over the day."
+    }
+  }
+}

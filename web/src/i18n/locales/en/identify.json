@@ -1,0 +1,331 @@
+{
+  "page": {
+    "title": "Identify a pilgrim",
+    "description": "Provide a face photo. It is matched against the reference photos of the selected set, and the closest enrolled identity is returned with a calibrated confidence."
+  },
+  "units": {
+    "bytes": "{{value}} B",
+    "kilobytes": "{{value}} KB",
+    "megabytes": "{{value}} MB",
+    "listSeparator": ", "
+  },
+  "errors": {
+    "unknown": "Unknown error",
+    "preparing": "{{dataset}} is still being prepared: {{stage}}",
+    "preparingNoStage": "{{dataset}} is still being prepared.",
+    "tooLarge": "The photo is larger than 15 MB.",
+    "notAnImage": "The file could not be read as an image.",
+    "notProcessed": "The image could not be processed.",
+    "heldOutOnly": "Only held-out photos can be used as probes.",
+    "unknownSample": "Unknown sample",
+    "recognitionFailed": "Recognition failed"
+  },
+  "parts": {
+    "imageUnavailable": "{{alt}} (image unavailable)",
+    "cannotBeChecked": "Cannot be checked",
+    "correct": "Correct",
+    "incorrect": "Incorrect"
+  },
+  "photo": {
+    "probeAlt": "Probe photo",
+    "uploadedAlt": "Uploaded photo {{name}}",
+    "heldOutAlt": "Held-out photo {{id}}",
+    "heldOutNumber": "Held-out photo #{{id}}",
+    "photoNumber": "Photo #{{id}}",
+    "referenceOf": "Reference photo of {{name}}",
+    "size": "{{width}} x {{height}} px"
+  },
+  "counts": {
+    "referencePhotos_one": "{{formatted}} reference photo",
+    "referencePhotos_other": "{{formatted}} reference photos",
+    "testPhotos_one": "{{formatted}} test photo",
+    "testPhotos_other": "{{formatted}} test photos",
+    "dimensions_one": "{{formatted}} dimension",
+    "dimensions_other": "{{formatted}} dimensions",
+    "threeAlgorithms": "3 algorithms"
+  },
+  "buildStatus": {
+    "loading": "Loading reference sets",
+    "listErrorTitle": "Reference sets could not be loaded",
+    "listErrorBody": "{{message}} Retrying automatically.",
+    "notReturned": "The recognition service did not return this reference set.",
+    "failedTitle": "{{dataset}} failed to build",
+    "failedBody": "{{message}} Recognition cannot run on this reference set until the API is restarted.",
+    "noMessage": "The service reported an error without a message.",
+    "progressLabel": "{{dataset}} build progress",
+    "preparing": "{{dataset}} is being prepared: photos are loaded and the three algorithms are trained and calibrated. Recognition is available as soon as this finishes."
+  },
+  "probe": {
+    "eyebrow": "Step 1",
+    "title": "Probe photo",
+    "scanning": "Scanning",
+    "replaceLabel": "Probe photo. Drop another image to replace it.",
+    "uploadLabel": "Upload a face photo: drop an image here or press Enter to browse",
+    "uploaded": "Uploaded photo",
+    "heldOut": "Held-out photo",
+    "uploadedMeta": "{{size}} · true identity unknown",
+    "heldOutMeta": "Not used in training · true identity is known and revealed with the result",
+    "replace": "Replace",
+    "remove": "Remove",
+    "dropActive": "Drop the photo to use it as the probe",
+    "dropIdle": "Drop a face photo here, or click to browse",
+    "dropHint": "One image, up to {{size}}. You can also paste from the clipboard.",
+    "rejected": {
+      "title": "That file cannot be used",
+      "tooLarge": "The photo is larger than {{size}}.",
+      "tooMany": "Drop one photo at a time.",
+      "notImage": "Only image files (JPEG, PNG, BMP, WebP) are accepted."
+    },
+    "autoCrop": {
+      "label": "Auto-crop to the face",
+      "notInstalled": "Face detection is not installed on the server, so photos are used as they are. Upload tight, front-facing face crops like the reference photos.",
+      "unknown": "The server did not report whether face detection is installed. Uploads are cropped to the face only if it is.",
+      "checking": "Checking whether the server can detect faces.",
+      "uploadsOnly": "Applies to uploads only. Held-out photos are already cropped.",
+      "enabled": "Detects the face in an upload and crops to it before matching."
+    },
+    "run": "Run recognition",
+    "running": "Running recognition",
+    "waiting": "Waiting for the reference set",
+    "notReady": "The reference set is not ready yet.",
+    "choosePhoto": "Choose a photo first: upload one or pick a held-out photo."
+  },
+  "samples": {
+    "title": "Try a held-out photo",
+    "description": "The algorithms never saw these during training, so the true identity is known and the result can be checked.",
+    "shuffle": "Shuffle",
+    "notReady": "Held-out photos appear here once the reference set is ready.",
+    "errorTitle": "Held-out photos could not be loaded",
+    "retry": "Try again",
+    "loading": "Loading held-out photos",
+    "empty": "This reference set has no held-out photos.",
+    "useAsProbe": "Use held-out photo {{id}} as the probe"
+  },
+  "history": {
+    "eyebrow": "This session",
+    "title": "Recent results",
+    "empty": "No recognitions yet in this session. Results appear here so you can reopen them."
+  },
+  "explainer": {
+    "eyebrow": "Reference set",
+    "fallbackTitle": "Reference set",
+    "inUse": "Reference set in use",
+    "intro": "{{description}} A probe photo is compared with every reference photo below, and the closest enrolled identity is returned with a confidence.",
+    "stats": {
+      "identities": "Identities",
+      "identitiesNote": "People enrolled in this set",
+      "referencePhotos": "Reference photos",
+      "referencePhotosNote": "What a probe is compared against",
+      "heldOutPhotos": "Held-out photos",
+      "heldOutPhotosNote": "Kept aside to measure accuracy"
+    },
+    "coversError": "Reference photos could not be loaded for the preview.",
+    "coversLabel": "First enrolled identities",
+    "coverTitle": "{{name}} · {{photos}}",
+    "coversNote": "One reference photo for each of the first 12 identities. Every photo is reduced to {{size}} x {{size}} grayscale ({{features}} values) before matching.",
+    "accuracy": {
+      "eyebrow": "Measured on held-out photos",
+      "title": "How often each algorithm names the right person",
+      "empty": "The service returned no algorithm results for this set.",
+      "best": "Most accurate here",
+      "notSelected": "not selected",
+      "correctOf": "{{correct}} of {{total}}",
+      "barLabel": "{{model}} held-out accuracy {{value}}"
+    },
+    "confidence": {
+      "eyebrow": "Reading the answer",
+      "title": "What the confidence means",
+      "intro": "Confidence is the probability that the top match is correct, calibrated on the held-out photos of this reference set. It is reported in three bands.",
+      "bands": {
+        "matchRange": "{{value}} and above",
+        "matchMeaning": "Accept the identity.",
+        "reviewRange": "{{from}} to {{to}}",
+        "reviewMeaning": "An officer should compare the photos.",
+        "noMatchRange": "Below {{value}}",
+        "noMatchMeaning": "Do not rely on the name."
+      },
+      "honesty": "The system always returns the closest enrolled identity. A person who is not enrolled will still get a name, which is why low confidence is reported as \"$t(common:verdict.no_match)\". Confidence is calibrated on enrolled people only, so it can also be high for someone who is not enrolled or for a photo that is not a face."
+    }
+  },
+  "processing": {
+    "label": "Recognition in progress",
+    "eyebrow": "In progress",
+    "title": "Matching the probe against the reference set",
+    "photo": {
+      "title": "Photo",
+      "value": "Reading the probe",
+      "detail": "Decoding the image sent to the service."
+    },
+    "normalise": {
+      "title": "Normalise",
+      "value": "Grayscale 64 x 64",
+      "detail": "{{values}} pixel values per photo."
+    },
+    "describe": {
+      "title": "Describe",
+      "lbph": "8 x 8 grid of histograms",
+      "projection": "Projection",
+      "detail": "Turning the pixels into the features each algorithm compares."
+    },
+    "compare": {
+      "title": "Compare",
+      "fallbackValue": "Reference photos",
+      "detail_one": "Searching {{formatted}} enrolled identity.",
+      "detail_other": "Searching {{formatted}} enrolled identities.",
+      "fallbackDetail": "Searching the gallery."
+    },
+    "calibrate": {
+      "title": "Calibrate",
+      "value": "Confidence",
+      "detail": "Mapping the raw score to a probability."
+    }
+  },
+  "pipeline": {
+    "eyebrow": "How this was computed",
+    "title": "{{model}} pipeline",
+    "photo": {
+      "title": "Photo",
+      "enrolmentCrop": "Enrolment crop",
+      "uploadCropped": "Uploaded photo, cropped to the detected face.",
+      "uploadAsIs": "Uploaded photo, used as provided.",
+      "heldOut": "Held-out photo from the reference set, never used in training."
+    },
+    "normalise": {
+      "title": "Normalise",
+      "value": "Grayscale 64 x 64",
+      "detail": "{{values}} pixel values, the same form as every reference photo."
+    },
+    "description": {
+      "title": "Description",
+      "value": "8 x 8 grid of histograms",
+      "detail": "Local binary patterns are counted in 64 cells of the face. No projection is learned."
+    },
+    "projection": {
+      "title": "Projection",
+      "lda": "PCA compresses the pixels, then LDA keeps the directions that separate identities.",
+      "pca": "PCA keeps the directions that hold 95% of the variance of the reference photos."
+    },
+    "compare": {
+      "title": "Compare",
+      "lbph_one": "Chi-square distance to the photos of {{formatted}} identity. The closest one wins.",
+      "lbph_other": "Chi-square distance to the photos of {{formatted}} identities. The closest one wins.",
+      "knn_one": "The 5 nearest photos among {{formatted}} identity vote, weighted by distance.",
+      "knn_other": "The 5 nearest photos among {{formatted}} identities vote, weighted by distance."
+    },
+    "calibrate": {
+      "title": "Calibrate",
+      "value": "{{value}} confidence",
+      "detail": "The raw score is mapped to a probability fitted on held-out photos. Verdict: {{verdict}}."
+    }
+  },
+  "match": {
+    "label": "Recognition result",
+    "header": "Result · {{dataset}}",
+    "probe": "Probe",
+    "uploadedPhoto": "Uploaded photo",
+    "closestReference": "Closest reference",
+    "closestReferenceAlt": "Closest reference photo, enrolled as {{name}}",
+    "closestIdentity": "Closest enrolled identity",
+    "confidence": "confidence",
+    "gaugeLabel": "Confidence {{value}} that the top match is correct",
+    "honesty": "The system always returns the closest enrolled identity. A person who is not enrolled will still get a name, which is why low confidence is reported as \"$t(common:verdict.no_match)\". Confidence is calibrated on enrolled people only, so it can also be high for someone who is not enrolled or for a photo that is not a face. Confirm the match by eye before acting on it.",
+    "trueIdentity": {
+      "label": "True identity",
+      "notReported": "Not reported",
+      "unchecked": "The service did not report whether this is correct.",
+      "correct": "Known from the held-out set. The answer is correct.",
+      "wrong": "Known from the held-out set. The answer is wrong.",
+      "unknown": "Unknown",
+      "upload": "This is an upload, so the result cannot be checked automatically."
+    },
+    "algorithmNote": "{{accuracy}} correct on this set's held-out photos · answered in {{time}}",
+    "rawScore": {
+      "label": "Raw score",
+      "vote_share": "{{share}} of the distance-weighted vote of 5 nearest references",
+      "chi_square_distance": "chi-square distance {{distance}} to the closest reference (lower is closer)",
+      "withheld": "Confidence withheld: the photo does not resemble the reference face photos (reconstruction error {{error}}, limit {{limit}}). The name shown is only the closest enrolled identity."
+    },
+    "agreement": {
+      "label": "Agreement",
+      "single": "Only one algorithm was run, so there is nothing to compare.",
+      "all_one": "All {{count}} algorithms agree on this identity.",
+      "all_other": "All {{count}} algorithms agree on this identity.",
+      "onlyNamed": "Only {{names}} returned this identity. The other algorithms disagree.",
+      "onlyThis": "Only this algorithm returned this identity. The other algorithms disagree.",
+      "some_one": "{{count}} of {{of}} algorithms agree on this identity ({{names}}).",
+      "some_other": "{{count}} of {{of}} algorithms agree on this identity ({{names}})."
+    }
+  },
+  "comparison": {
+    "eyebrow": "Side by side",
+    "title": "What each algorithm answered",
+    "aside": "Select a row to inspect its candidates below",
+    "columns": {
+      "identity": "Identity",
+      "confidence": "Confidence",
+      "verdict": "Verdict",
+      "raw": "Raw",
+      "time": "Time",
+      "accuracy": "Accuracy",
+      "check": "Check"
+    },
+    "showDetails": ", show details",
+    "headline": "Headline",
+    "answeredIn": "answered in {{time}}",
+    "vote": "vote",
+    "distance": "dist.",
+    "footer": "Accuracy is each algorithm's share of correct answers on the held-out photos of this set. Vote share is higher for a stronger match. Chi-square distance is lower for a closer match. Confidence puts both on the same scale. The headline is the algorithm with the best held-out accuracy on this reference set."
+  },
+  "candidates": {
+    "title": "Ranked candidates",
+    "asideVote": "Share of the 5-neighbour vote",
+    "asideDistance": "Closest photo per identity",
+    "empty": "This algorithm returned no candidates for the probe.",
+    "scoreLabel": "Score {{score}} out of 100",
+    "voteShare": "vote share",
+    "distance": "distance",
+    "single": "All 5 nearest reference photos belong to one identity, so there is no second candidate."
+  },
+  "neighbors": {
+    "title": "Nearest reference photos",
+    "aside": "Smaller distance is closer",
+    "empty": "This algorithm returned no neighbouring photos.",
+    "alt": "Reference photo {{id}} of {{name}}",
+    "noDistance": "no distance",
+    "distance": "d {{value}}",
+    "note": "Photos outlined in green belong to the returned identity, {{name}}."
+  },
+  "probeDetails": {
+    "eyebrow": "Input",
+    "title": "What the algorithms saw",
+    "alt": "Probe after preprocessing: 64 by 64 pixels, grayscale",
+    "modelInput": "Model input",
+    "modelInputValue": "64 x 64 grayscale, {{values}} values",
+    "originalSize": "Original size",
+    "sizeNotReported": "Not reported for held-out photos",
+    "faceDetection": "Face detection",
+    "detectionUnavailable": "Not available on this server",
+    "faceFound": "Face found",
+    "noFaceFound": "No face found",
+    "crop": "Crop",
+    "croppedBox": "Cropped to {{width}} x {{height}} px at ({{x}}, {{y}})",
+    "croppedFace": "Cropped to the detected face",
+    "notCropped": "Not cropped, the whole photo was used",
+    "note": "Every algorithm works from this small image only. Colour, background and fine detail in the original photo are discarded."
+  },
+  "record": {
+    "eyebrow": "Proof of concept",
+    "title": "Service record a match would open",
+    "permitNumber": "Permit number",
+    "campaign": "Campaign",
+    "camp": "Camp",
+    "jamaratSlot": "Jamarat slot",
+    "mobility": "Mobility",
+    "note": "This record is illustrative. It is generated from the identity label {{identity}} and is not about the person in the photo. It shows what a \"$t(common:verdict.match)\" verdict could bring up at a checkpoint."
+  },
+  "result": {
+    "emptyEyebrow": "Result",
+    "emptyTitle": "The service returned no result",
+    "emptyBody": "The response for this probe contained no algorithm output. Run the recognition again."
+  }
+}

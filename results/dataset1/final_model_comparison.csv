@@ -1,0 +1,4 @@
+Model,Test Accuracy
+PCA + KNN,0.5784
+PCA + LDA + KNN,0.8697
+LBPH,0.9715

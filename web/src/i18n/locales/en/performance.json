@@ -1,0 +1,299 @@
+{
+  "page": {
+    "description": "How often each algorithm names the right person on photos it has never seen, and how far its confidence can be trusted. Every number on this page is measured on held-out photos of enrolled people. Sections 1 and 3 to 5 follow the selected reference set.",
+    "loading": "Loading reference sets",
+    "serviceDown": {
+      "title": "The recognition service is not answering",
+      "fallback": "The list of reference sets could not be loaded.",
+      "retry": "This page retries every 3 seconds and fills in when the service responds."
+    },
+    "headline": {
+      "titleFor": "Held-out accuracy on the {{set}}",
+      "title": "Held-out accuracy",
+      "pendingLead": "Accuracy, training time and parameters of the three models appear here once this reference set is ready."
+    },
+    "unknownSet": {
+      "title": "This reference set is not known to the service",
+      "body": "Choose another reference set in the selector above."
+    },
+    "sets": {
+      "title": "Both reference sets side by side",
+      "lead": "The same three algorithms, with the same parameters, on enrolment-quality photos and on unconstrained photos."
+    },
+    "waiting": {
+      "title": "Sections 3 to 5 are waiting for this reference set",
+      "body": "Confidence bands, per-identity accuracy and confusions are computed when the models have been fitted. Current stage: {{stage}}."
+    },
+    "method": {
+      "title": "Method note",
+      "lead": "How the figures above were produced, and what they do and do not cover."
+    }
+  },
+  "report": {
+    "section": "Section {{number}}",
+    "figure": "Figure {{number}}",
+    "table": "Table {{number}}",
+    "reading": "Reading",
+    "photoAlt": "Reference photo of {{name}}"
+  },
+  "errors": {
+    "preparing": "{{set}} is still being prepared: {{stage}}"
+  },
+  "units": {
+    "seconds": "{{value}} s"
+  },
+  "n": {
+    "photos_one": "{{n}} photo",
+    "photos_other": "{{n}} photos",
+    "heldOutPhotos_one": "{{n}} held-out photo",
+    "heldOutPhotos_other": "{{n}} held-out photos",
+    "referencePhotos_one": "{{n}} reference photo",
+    "referencePhotos_other": "{{n}} reference photos",
+    "identities_one": "{{n}} identity",
+    "identities_other": "{{n}} identities",
+    "wrongAnswers_one": "{{n}} wrong answer",
+    "wrongAnswers_other": "{{n}} wrong answers",
+    "scoreBins_one": "{{n}} score bin",
+    "scoreBins_other": "{{n}} score bins"
+  },
+  "headline": {
+    "best": "Most accurate on this set",
+    "accuracy": "Held-out accuracy",
+    "accuracyAria": "{{model}} held-out accuracy",
+    "correctOf": "{{correct}} of {{n}} photos correct",
+    "trainingTime": "Training time",
+    "sentence": "{{model}} names the right person in {{correct}} of {{n}} held-out photos ({{accuracy}}).",
+    "sentenceAhead": "{{model}} names the right person in {{correct}} of {{n}} held-out photos ({{accuracy}}), {{points}} points ahead of {{second}}.",
+    "noModels": "The service returned no model results for this reference set.",
+    "facts": {
+      "identities": "Enrolled identities",
+      "referencePhotos": "Reference photos",
+      "heldOutPhotos": "Held-out photos",
+      "input": "Model input",
+      "inputValue": "{{size}} x {{size}} px grayscale",
+      "chance": "Chance level",
+      "chanceValue": "{{percent}} (1 in {{identities}})",
+      "unknown": "unknown"
+    },
+    "params": {
+      "pcaComponents": "PCA components",
+      "pcaComponentsVariance": "{{components}} ({{percent}}% variance)",
+      "ldaComponents": "LDA components",
+      "knnNeighbors": "K neighbours",
+      "knnWeights": "Vote weighting",
+      "knnWeightsValue": {
+        "distance": "by distance",
+        "uniform": "by uniform",
+        "other": "by {{value}}"
+      },
+      "radius": "LBP radius",
+      "radiusValue": "{{value}} px",
+      "neighbors": "LBP neighbours",
+      "grid": "Histogram grid",
+      "gridValue": "{{x}} x {{y}} cells"
+    }
+  },
+  "progress": {
+    "status": {
+      "pending": "Waiting to start",
+      "loading": "Loading photos",
+      "training": "Fitting the models",
+      "ready": "Ready",
+      "error": "Build failed"
+    },
+    "statusLine": "{{status}} · {{percent}}%",
+    "stageLine": "{{set}}: {{stage}}",
+    "failedTitle": "{{set}} could not be prepared",
+    "noMessage": "The recognition service reported an error without a message.",
+    "restart": "Restart the API to try again.",
+    "body": "The photos are being loaded and the three models fitted and evaluated. The larger set takes several minutes after the service starts. This page fills in by itself when the set is ready."
+  },
+  "comparison": {
+    "title": "Held-out accuracy by model, both reference sets",
+    "yAxis": "Held-out accuracy (%)",
+    "emptyChart": "Accuracy bars appear here when the first reference set is ready.",
+    "takeaway": {
+      "none": "No reference set has finished building yet, so there is nothing to compare.",
+      "onlyOne": "Only the {{set}} is ready: its best model, {{model}}, reaches {{accuracy}}.",
+      "onlyOneFailed": "Only the {{set}} is ready: its best model, {{model}}, reaches {{accuracy}}. The {{other}} failed to build, so it has no bars.",
+      "onlyOneBuilding": "Only the {{set}} is ready: its best model, {{model}}, reaches {{accuracy}}. Bars for the {{other}} appear when it finishes building.",
+      "both": "The best model falls from {{top}} on the {{strong}} ({{topModel}}) to {{low}} on the {{weak}} ({{lowModel}}), a drop of {{points}} points."
+    },
+    "summary": {
+      "identities": "Identities",
+      "heldOutPhotos": "Held-out photos",
+      "chance": "Chance level",
+      "unknown": "unknown",
+      "best": "Best model",
+      "bestValue": "{{model}}, {{accuracy}}",
+      "noBest": "none reported"
+    },
+    "harder": "The in-the-wild set is harder because its photos vary in pose, lighting and expression, it holds far more identities, and every photo is reduced to a 64 x 64 grayscale image before matching.",
+    "harderCounts": "The in-the-wild set is harder because its photos vary in pose, lighting and expression, it holds {{wild}} identities instead of {{controlled}}, and every photo is reduced to a 64 x 64 grayscale image before matching."
+  },
+  "inspection": {
+    "loading": "Loading the evaluation",
+    "errorTitle": "The evaluation could not be loaded",
+    "errorBody": "Confidence bands, per-identity accuracy and confusions come from this request.",
+    "retry": "Try again",
+    "retrying": "Retrying",
+    "emptyTitle": "No model was evaluated on this reference set",
+    "emptyBody": "The service returned an empty evaluation.",
+    "model": "Model under inspection",
+    "modelHint": "Sections 3 to 5 describe one model at a time.",
+    "confidence": {
+      "title": "Confidence you can act on",
+      "lead": "Each answer carries a confidence: the estimated probability that the top match is correct. It places the answer in one of three bands. The figures below check those bands against the {{n}} held-out photos for {{model}}."
+    },
+    "identities": {
+      "title": "Per-identity accuracy",
+      "lead": "Accuracy is not spread evenly. Some enrolled people are recognised in every photo, others rarely."
+    },
+    "confusions": {
+      "title": "Most frequent confusions",
+      "lead": "Pairs where photos of one person are returned as another, counted over the held-out photos."
+    }
+  },
+  "verdicts": {
+    "range": {
+      "match": "confidence 80% or more",
+      "review": "confidence 50% to 80%",
+      "no_match": "confidence under 50%"
+    },
+    "never": "{{model}} never reaches the Match band on this set: none of the {{n}} held-out photos scores 80% confidence or more, so every answer needs a person to check it.",
+    "sentence": "When {{model}} says Match it is right {{accuracy}} of the time. It says so for {{matched}} of {{n}} held-out photos ({{share}}); the rest go to review or are flagged as unreliable.",
+    "shareAria": "Share of held-out photos per verdict: {{list}}",
+    "shareItem": "{{verdict}} {{share}}",
+    "listSeparator": ", ",
+    "rightWhenIssued": "Right when issued",
+    "neverIssued": "never issued",
+    "shareOfPhotos": "Share of photos",
+    "partOf": "{{part}} of {{total}}",
+    "empty": "The service returned no verdict bands for this model."
+  },
+  "charts": {
+    "empty": "The service returned no bins for this model.",
+    "series": {
+      "observed": "Observed accuracy",
+      "meanCalibrated": "Mean calibrated confidence",
+      "meanConfidence": "Mean confidence",
+      "correctIdentity": "Correct identity",
+      "wrongIdentity": "Wrong identity",
+      "correct": "Correct",
+      "wrong": "Wrong"
+    },
+    "range": {
+      "plain": "{{min}} to {{max}}",
+      "percent": "{{min}} to {{max}}%"
+    },
+    "tooltip_one": "{{metric}} {{range}} · {{count}} photo",
+    "tooltip_other": "{{metric}} {{range}} · {{count}} photos",
+    "reliability": {
+      "title": "Reliability: confidence against observed accuracy, per raw-score bin",
+      "yAxis": "Share correct (%)",
+      "xAxis": {
+        "vote_share": {
+          "higher": "Raw score bin: Vote share (%), higher is better",
+          "lower": "Raw score bin: Vote share (%), lower is better"
+        },
+        "chi_square_distance": {
+          "higher": "Raw score bin: Chi-square distance, higher is better",
+          "lower": "Raw score bin: Chi-square distance, lower is better"
+        }
+      },
+      "takeaway_one": "Across {{n}} score bin the confidence differs from the observed accuracy by {{mean}} points on average and by at most {{worst}} points ({{metric}} {{range}}). It was fitted on these same photos, so expect a wider gap on new ones.",
+      "takeaway_other": "Across {{n}} score bins the confidence differs from the observed accuracy by {{mean}} points on average and by at most {{worst}} points ({{metric}} {{range}}). It was fitted on these same photos, so expect a wider gap on new ones."
+    },
+    "histogram": {
+      "title": "Raw score distribution: correct and wrong answers",
+      "yAxis": "Held-out photos (count)",
+      "xAxis": {
+        "vote_share": {
+          "higher": "Vote share (%), higher is better (bin lower edge)",
+          "lower": "Vote share (%), lower is better (bin lower edge)"
+        },
+        "chi_square_distance": {
+          "higher": "Chi-square distance, higher is better (bin lower edge)",
+          "lower": "Chi-square distance, lower is better (bin lower edge)"
+        }
+      },
+      "takeaway": {
+        "allCorrect": "All {{n}} held-out photos are answered correctly, at every score.",
+        "below": "{{wrong}} of {{n}} held-out photos get the wrong identity. {{share}}% of those errors have a {{metric}} below {{cut}}, the weaker half of the range.",
+        "above": "{{wrong}} of {{n}} held-out photos get the wrong identity. {{share}}% of those errors have a {{metric}} above {{cut}}, the weaker half of the range.",
+        "belowWithRate": "{{wrong}} of {{n}} held-out photos get the wrong identity. {{share}}% of those errors have a {{metric}} below {{cut}}, the weaker half of the range. In that half {{rate}}% of answers are wrong.",
+        "aboveWithRate": "{{wrong}} of {{n}} held-out photos get the wrong identity. {{share}}% of those errors have a {{metric}} above {{cut}}, the weaker half of the range. In that half {{rate}}% of answers are wrong."
+      }
+    }
+  },
+  "identities": {
+    "title": "Held-out accuracy per identity, {{model}}",
+    "columns": {
+      "number": "No.",
+      "display_name": "Identity",
+      "test_images": "Held-out photos",
+      "correct": "Correct",
+      "accuracy": "Accuracy"
+    },
+    "showing": "Showing {{shown}} of {{n}} identities",
+    "scopeAria": "Which identities to list",
+    "all": "All identities",
+    "hardest": "Hardest 10",
+    "empty": "No identities were evaluated for this model.",
+    "tableAria": "Per-identity accuracy table",
+    "noRows": "The service returned no per-identity results for this model.",
+    "takeaway_one": "{{perfect}} of {{identities}} identities are recognised in every held-out photo and {{underHalf}} in fewer than half. The hardest is {{name}}: {{correct}} of {{n}} photo correct ({{accuracy}}).",
+    "takeaway_other": "{{perfect}} of {{identities}} identities are recognised in every held-out photo and {{underHalf}} in fewer than half. The hardest is {{name}}: {{correct}} of {{n}} photos correct ({{accuracy}})."
+  },
+  "confusions": {
+    "title": "Most frequent confusions, {{model}}",
+    "empty": "No wrong answers on the held-out photos, so no identity pair is confused.",
+    "coversFailed": "Cover photos could not be loaded from the gallery, so initials are shown instead.",
+    "trueIdentity": "True identity",
+    "predictedIdentity": "Predicted identity",
+    "count": "Count",
+    "returnedAs": "returned as",
+    "rowTitle_one": "{{count}} held-out photo",
+    "rowTitle_other": "{{count}} held-out photos",
+    "photos_one": "photo",
+    "photos_other": "photos",
+    "ofHeldOut_one": "of this person's {{n}} held-out photo",
+    "ofHeldOut_other": "of this person's {{n}} held-out photos",
+    "times": {
+      "twice": "twice",
+      "n_one": "once",
+      "n_other": "{{count}} times"
+    },
+    "takeaway": {
+      "none": "{{model}} made no errors on the held-out photos, so there are no confusions to list.",
+      "spread_one": "No pair is confused more than once: the {{n}} wrong answer are spread across different identities rather than concentrated on look-alikes.",
+      "spread_other": "No pair is confused more than once: the {{n}} wrong answers are spread across different identities rather than concentrated on look-alikes.",
+      "mostFrequent": "{{truth}} is taken for {{predicted}} {{times}}, the most frequent error.",
+      "mostFrequentWithReverse": "{{truth}} is taken for {{predicted}} {{times}}, the most frequent error; the reverse happens {{reverseTimes}}.",
+      "share": "The {{pairs}} pairs listed account for {{listed}} of {{n}} wrong answers ({{percent}}%)."
+    }
+  },
+  "method": {
+    "split": {
+      "term": "Split",
+      "text": "Each reference set is divided once, {{reference}}/{{heldOut}}, stratified by identity so every person appears on both sides, with random_state {{seed}}.",
+      "textWithCounts": "Each reference set is divided once, {{reference}}/{{heldOut}}, stratified by identity so every person appears on both sides, with random_state {{seed}}. For this set that is {{referencePhotos}} reference photos and {{heldOutPhotos}} held-out photos."
+    },
+    "fitting": {
+      "term": "Fitting",
+      "text": "PCA, LDA, the nearest-neighbour index and the LBPH histograms are fitted on the reference split only. The held-out photos are never seen during fitting."
+    },
+    "evaluation": {
+      "term": "Evaluation",
+      "text": "Each model is evaluated once on the held-out split. Accuracy is the share of held-out photos whose top match is the true identity."
+    },
+    "confidence": {
+      "term": "Confidence",
+      "text": "Confidence is an isotonic calibration of the raw score (vote share, or chi-square distance for LBPH), fitted on that same held-out split. The reliability figures above are therefore measured on the photos the calibration was fitted to and are optimistic."
+    },
+    "limits": {
+      "term": "Limits",
+      "text": "Every held-out photo shows an enrolled person, so these figures describe enrolled people only. The models always return the nearest enrolled identity, including for a person who is not enrolled, and the confidence was never measured on such a person. Treat a Match on someone who may not be enrolled as a lead to verify, not as a finding."
+    }
+  }
+}

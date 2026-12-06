@@ -1,0 +1,441 @@
+{
+  "page": {
+    "notice": "Scripted proof of concept. It answers a fixed set of questions from the platform's data; it is not a language model.",
+    "questionsButton": "Questions",
+    "sheetTitle": "Questions it can answer",
+    "sheetDescription": "Choose one to ask it. The list is fixed.",
+    "newConversation": "New conversation",
+    "conversationLabel": "Assistant conversation",
+    "startTitle": "Start with a question",
+    "startBody": "Each answer is computed when you ask, from the recognition engine and its log, and from the simulated operations data. Every answer lists its sources and marks which are real and which are simulated. Questions outside the list below get no answer rather than a guess."
+  },
+  "composer": {
+    "label": "Question for the assistant",
+    "placeholder": "Ask about accuracy, the reference sets, the recognition log or crowd operations",
+    "hint": "<0>Enter</0> to send <1>·</1> <0>Shift+Enter</0> for a new line",
+    "ask": "Ask",
+    "answering": "Answering"
+  },
+  "transcript": {
+    "conversation": "Conversation",
+    "operator": "Operator",
+    "assistant": "Assistant",
+    "noAnswer": "No answer",
+    "working": "Reading the platform data",
+    "sources": "Sources",
+    "real": "Real",
+    "simulated": "Simulated",
+    "askNext": "Ask next"
+  },
+  "blocks": {
+    "noPhoto": "No reference photo available for {{name}}",
+    "photoAlt": "Reference photo of {{name}}",
+    "failed": "Failed",
+    "buildFailed": "The reference set could not be built.",
+    "buildProgress": "{{label}} build progress",
+    "value": "Value",
+    "people": "people",
+    "px": "px"
+  },
+  "dataInReach": {
+    "label": "Data the assistant reads",
+    "title": "Data it reads",
+    "unreachable": "The recognition service is not reachable, so questions about accuracy and reference sets cannot be answered. Retrying every few seconds.",
+    "noSets": "The recognition service reports no reference set.",
+    "setSize": "{{identities}}, {{photos}}",
+    "failed": "Failed to build. {{error}}",
+    "noDetail": "No detail was reported.",
+    "notReady": "Answers about this set will say it is not ready yet.",
+    "log": "Recognition log",
+    "logUnreadable": "The log could not be read.",
+    "logEmpty": "Empty. Run a match on the Identify page to fill it.",
+    "logged_one": "{{n}} recognition logged",
+    "logged_other": "{{n}} recognitions logged",
+    "operations": "Operations data",
+    "operationsDetail": "{{zones}}, {{checkpoints}}, alerts, hourly flow"
+  },
+  "suggestions": {
+    "groupLabel": "{{title}} questions",
+    "recognition": {
+      "title": "Recognition",
+      "note": "Measured by the recognition engine and the recognition log"
+    },
+    "reference": {
+      "title": "Reference data",
+      "note": "The two reference sets held by the engine"
+    },
+    "operations": {
+      "title": "Operations",
+      "note": "Crowd and checkpoint figures"
+    }
+  },
+  "questions": {
+    "bestAlgorithm": "Which algorithm is most accurate?",
+    "confidence": "How is confidence calculated?",
+    "needsReview": "What does \"needs review\" mean?",
+    "notEnrolled": "What happens with a person who is not enrolled?",
+    "howLbph": "How does LBPH work?",
+    "logSummary": "How many recognitions have been run so far?",
+    "speed": "How fast is recognition?",
+    "datasetSize": "How many identities and reference photos are enrolled?",
+    "whySecondHarder": "Why is the second reference set harder?",
+    "hardestIdentities": "Which identities are hardest to recognise?",
+    "confusions": "What are the most common confusions?",
+    "preprocessing": "How does preprocessing work?",
+    "busiestZone": "Which zone is busiest right now?",
+    "zoneStatus": "Which zones are critical or elevated?",
+    "checkpoints": "Which checkpoints are offline or degraded?",
+    "alerts": "What are the open alerts?",
+    "peakHour": "What is the peak hour today?",
+    "pilgrims": "How many pilgrims are on site?",
+    "accuracyLda": "How accurate is PCA + LDA + KNN?",
+    "accuracyPca": "How accurate is PCA + KNN?",
+    "accuracyLbph": "How accurate is LBPH?",
+    "help": "What can you answer?",
+    "identitiesEnrolled": "How many identities are enrolled?",
+    "howPca": "How does PCA work?",
+    "howLda": "How does LDA work?",
+    "topIdentities": "Which identities are matched most often?",
+    "screened": "How many faces were screened today?"
+  },
+  "sources": {
+    "evaluation": "Recognition engine, held-out evaluation",
+    "configuration": "Recognition engine, model configuration",
+    "log": "Recognition log",
+    "operations": "Operations data"
+  },
+  "list": {
+    "separator": ", ",
+    "and": " and ",
+    "clauseSeparator": ", ",
+    "clauseAnd": " and "
+  },
+  "counts": {
+    "identities_one": "{{n}} identity",
+    "identities_other": "{{n}} identities",
+    "photos_one": "{{n}} photo",
+    "photos_other": "{{n}} photos",
+    "referencePhotos_one": "{{n}} reference photo",
+    "referencePhotos_other": "{{n}} reference photos",
+    "heldOutPhotos_one": "{{n}} held-out photo",
+    "heldOutPhotos_other": "{{n}} held-out photos",
+    "recognitions_one": "{{n}} recognition",
+    "recognitions_other": "{{n}} recognitions",
+    "loggedRecognitions_one": "{{n}} logged recognition",
+    "loggedRecognitions_other": "{{n}} logged recognitions",
+    "times_one": "{{n}} time",
+    "times_other": "{{n}} times",
+    "matches_one": "{{n}} match",
+    "matches_other": "{{n}} matches",
+    "zones_one": "{{n}} zone",
+    "zones_other": "{{n}} zones",
+    "monitoredZones_one": "{{n}} monitored zone",
+    "monitoredZones_other": "{{n}} monitored zones",
+    "checkpoints_one": "{{n}} checkpoint",
+    "checkpoints_other": "{{n}} checkpoints",
+    "people_one": "{{n}} person",
+    "people_other": "{{n}} people",
+    "entries_one": "{{n}} entry",
+    "entries_other": "{{n}} entries",
+    "faces_one": "{{n}} face",
+    "faces_other": "{{n}} faces"
+  },
+  "status": {
+    "dataset": {
+      "pending": "pending",
+      "loading": "loading",
+      "training": "training",
+      "ready": "ready",
+      "error": "error"
+    },
+    "zone": {
+      "normal": "Normal",
+      "elevated": "Elevated",
+      "critical": "Critical"
+    },
+    "checkpoint": {
+      "online": "Online",
+      "degraded": "Degraded",
+      "offline": "Offline"
+    },
+    "checkpointInline": {
+      "online": "online",
+      "degraded": "degraded",
+      "offline": "offline"
+    },
+    "severity": {
+      "info": "Info",
+      "warning": "Warning",
+      "critical": "Critical"
+    }
+  },
+  "engine": {
+    "unreachable": "I cannot answer that right now because the recognition service did not respond.",
+    "preparing": "The reference set is still being prepared.",
+    "noSet": "No reference set is loaded in the recognition service.",
+    "failed": "The {{set}} failed to build: {{error}}",
+    "failedNoDetail": "The {{set}} failed to build.",
+    "building": "The {{set}} is still being prepared (stage: {{stage}}, {{progress}} done), so I cannot report its numbers yet.",
+    "notReadyCaption": "Reference sets not ready",
+    "couldNotBuild": "I recognised the question but could not build the answer from the data that is currently loaded. Try again in a moment.",
+    "dataUnreadable": "The platform data could not be read, so I have no answer. Check that the recognition service is running and ask again.",
+    "noAnswer": "The recognition service did not answer."
+  },
+  "log": {
+    "unavailable": "I cannot read the recognition log right now because the recognition service did not respond.",
+    "empty": "No recognition has been logged yet, so there is nothing to summarise. Run a match on the Identify page and ask again."
+  },
+  "intents": {
+    "general": {
+      "topicsCaption": "Questions I can answer",
+      "coverage": {
+        "unreachable": "The recognition service is not responding at the moment, so only the simulated operations questions will work.",
+        "readySet": "the {{set}} ({{identities}}, {{photos}})",
+        "readyOnly": "Right now the engine holds {{ready}}{{log}}.",
+        "readyAndWaiting_one": "Right now the engine holds {{ready}}, while the {{waiting}} is still being prepared{{log}}.",
+        "readyAndWaiting_other": "Right now the engine holds {{ready}}, while the {{waiting}} are still being prepared{{log}}.",
+        "waitingOnly_one": "Right now the {{waiting}} is still being prepared{{log}}.",
+        "waitingOnly_other": "Right now the {{waiting}} are still being prepared{{log}}.",
+        "noneLoaded": "No reference set is loaded{{log}}.",
+        "log": ", and the log holds {{recognitions}}"
+      }
+    },
+    "help": {
+      "text": "I answer a fixed set of questions about this platform: how the three recognition algorithms perform and work, what the reference sets contain, what has been logged, and the state of the simulated crowd operations. I am a scripted matcher, not a language model, so I only understand questions close to the ones listed below."
+    },
+    "greeting": {
+      "text": "Peace be upon you. I answer questions about the recognition engine, its reference sets, the recognition log and the simulated crowd operations.",
+      "salam": "Peace be upon you. I answer questions about the recognition engine, its reference sets, the recognition log and the simulated crowd operations."
+    },
+    "fallback": {
+      "text": "I do not have an answer for that. I only answer a fixed set of questions from the platform data, and I will not guess. These are the topics I cover:"
+    },
+    "best_algorithm": {
+      "followedBy": "It is followed by {{others}}.",
+      "other": "{{model}} at {{accuracy}}",
+      "overall": "Overall, {{model}} leads on every reference set.",
+      "noWinner": "There is no single winner: the leading algorithm differs between the reference sets.",
+      "weak": "Note that on the {{sets}} even the best algorithm is wrong more often than it is right, so its answers there need manual checking.",
+      "caption": "Held-out accuracy, {{set}}",
+      "perSet": "On the {{set}}, {{best}} is the most accurate: it named {{correct}} of {{heldOut}} correctly ({{accuracy}})."
+    },
+    "model_accuracy": {
+      "below50": "Where accuracy is below 50%, most of its answers are wrong and should not be relied on without a manual check.",
+      "noEvaluation": "{{model}} has no evaluation on the reference sets that are ready.",
+      "caption": "{{model}}, held-out accuracy",
+      "perSet": "On the {{set}}, {{model}} named {{correct}} of {{heldOut}} correctly, an accuracy of {{accuracy}}. That ranks it {{rank}} of {{models}} on this set.",
+      "note": "{{correct}} of {{photos}}"
+    },
+    "compare_sets": {
+      "caption": "Reference sets side by side",
+      "measure": "Measure",
+      "identities": "Identities",
+      "referencePhotos": "Reference photos",
+      "perIdentity": "Reference photos per identity",
+      "about": "about {{n}}",
+      "heldOut": "Held-out photos",
+      "chance": "Chance level",
+      "modelAccuracy": "{{model}} accuracy",
+      "onlyOne": "Only the {{set}} is ready, so there is nothing to compare it with yet. Its best algorithm, {{model}}, reaches {{accuracy}} on held-out photos.",
+      "gap": "The {{easy}} is far easier than the {{hard}}. The best algorithm reaches {{easyAccuracy}} on the first ({{easyModel}}) and {{hardAccuracy}} on the second ({{hardModel}}).",
+      "pixels": "All three algorithms compare pixel patterns in a {{size}} x {{size}} grayscale image. They cope with changes in lighting on a frontal face, but a turned head, a different expression or a busy background moves the pixels and the comparison breaks down. That is what the {{hard}} measures, and the result is shown as it is.",
+      "reasons": "Two things explain the gap. First, the task is larger: {{hardIdentities}} against {{easyCount}}, so a blind guess is right {{hardChance}} of the time instead of {{easyChance}}. Second, the photos differ in kind. The engine describes the first as \"{{easyDescription}}\" and the second as \"{{hardDescription}}\"."
+    },
+    "dataset_size": {
+      "text_one": "The {{set}} holds {{photos}} of {{identities}}. {{reference}} of them is a reference photo that the algorithms learn from, and {{heldOut}} are held out: the algorithms never see them during training, so they are used to measure accuracy.",
+      "text_other": "The {{set}} holds {{photos}} of {{identities}}. {{reference}} of them are reference photos that the algorithms learn from, and {{heldOut}} are held out: the algorithms never see them during training, so they are used to measure accuracy.",
+      "identities": "Identities",
+      "referencePhotos": "Reference photos",
+      "heldOutPhotos": "Held-out photos",
+      "allPhotos": "All photos"
+    },
+    "hardest_identities": {
+      "missing": "The per-identity evaluation of the {{set}} could not be loaded.",
+      "caption": "Lowest per-identity accuracy, {{set}}, {{model}}",
+      "text": "On the {{set}} with {{model}}, the hardest identity is {{name}}: {{correct}} of {{heldOut}} named correctly ({{accuracy}}). {{perfect}} of {{identities}} were named correctly every time."
+    },
+    "common_confusions": {
+      "missing": "The confusion data of the {{set}} could not be loaded.",
+      "none": "On the {{set}}, {{model}} made no repeated confusion on held-out photos.",
+      "caption": "Most frequent confusions, {{set}}, {{model}}",
+      "person": "Person in photo",
+      "namedAs": "Named as",
+      "times": "Times",
+      "text": "On the {{set}}, {{model}} named {{wrong}} of {{heldOut}} wrongly. The most frequent mistake is {{truth}} taken for {{predicted}}, {{times}}."
+    },
+    "confidence": {
+      "p1": "Confidence is a calibrated probability that the top match is the right person. Each algorithm produces a raw score: for the two KNN algorithms it is the share of the weighted neighbour vote won by the top identity (higher is better), and for LBPH it is a chi-square distance to the closest reference photo (lower is better).",
+      "p2": "Raw scores are not probabilities, so the engine fits a calibration curve (isotonic regression) on the held-out photos: for each raw score it looks up how often answers with that score were actually correct. That measured rate is the confidence shown to the operator.",
+      "p3": "The verdict follows from the confidence. {{match}} or more is a match, {{review}} to {{match}} needs review, and below {{review}} is no reliable match. The table shows how held-out photos fall into the bands and how often each band was right."
+    },
+    "bands": {
+      "caption": "Verdict bands on held-out photos, {{set}}, {{model}}",
+      "verdict": "Verdict",
+      "confidence": "Confidence",
+      "share": "Share of photos",
+      "correct": "Correct in band",
+      "rangeMatch": "{{value}} or more",
+      "rangeReview": "{{from}} to {{to}}",
+      "rangeNoMatch": "below {{value}}"
+    },
+    "needs_review": {
+      "meaning": "\"Needs review\" means the confidence is between {{review}} and {{match}}: the suggested identity is plausible but not reliable enough to act on alone.",
+      "measured": "On the {{set}}, {{share}} of held-out photos landed in this band.",
+      "measuredWithAccuracy": "On the {{set}}, {{share}} of held-out photos landed in this band, and the suggested identity was correct for {{accuracy}} of them.",
+      "operator": "The operator should compare the submitted photo with the matched reference photo, look at the other ranked candidates (the right person is often second or third), and confirm with the permit or another document before treating the person as identified. If the photo is poorly lit or the face is turned, retake it and run the match again."
+    },
+    "not_enrolled": {
+      "nearest": "The algorithms cannot say \"this person is not enrolled\". Each one always returns the nearest enrolled identity (one of {{enrolled}}), even when the person in the photo is in none of them.",
+      "enrolledItem": "{{identities}} in the {{set}}",
+      "protection": "The only protection is the confidence score. A stranger usually sits far from every reference photo, which tends to produce a low confidence and a \"no reliable match\" verdict (below {{review}}), but this is not guaranteed: a stranger who resembles an enrolled person can still receive a high score.",
+      "calibration": "The calibration was fitted on photos of enrolled people only, so it has never been tested against strangers.",
+      "lowBand": "For enrolled people, the share of held-out photos that fell below {{review}} was {{list}}.",
+      "lowBandItem": "{{share}} on the {{set}}",
+      "lead": "A match from this platform should be treated as a lead for the operator to confirm, not as proof of identity."
+    },
+    "method": {
+      "heldOutAccuracy": "held-out accuracy"
+    },
+    "how_lbph": {
+      "p1": "LBPH (Local Binary Pattern Histograms) describes a face by its fine texture. For every pixel it compares the {{neighbors}} pixels on a circle of radius {{radius}} around it with the centre: brighter gives 1, darker gives 0. The {{neighbors}} bits form a code that captures the local pattern (edge, corner, flat area) and barely changes when the whole image gets brighter or darker.",
+      "p2": "The image is then divided into a grid of {{gridX}} x {{gridY}} cells. Each of the {{cells}} cells gets a histogram of its codes, and the histograms are joined into one description of {{values}} values. To recognise a photo, its description is compared with every reference photo using the chi-square distance, and the closest reference photo gives the identity. A lower distance means a closer match.",
+      "p3": "Because it works on local texture, LBPH tolerates lighting changes better than the two PCA-based algorithms."
+    },
+    "how_pca": {
+      "p1": "PCA (principal component analysis, the \"eigenfaces\" method) treats each prepared photo as a list of {{features}} pixel values and finds the directions along which the reference photos differ most. The engine keeps enough directions to retain {{variance}} of the variance: {{components}}.",
+      "component_one": "{{count}} component on the {{set}}",
+      "component_other": "{{count}} components on the {{set}}",
+      "p2_one": "Every photo is then described by its coordinates along those directions instead of by raw pixels. To recognise a photo, the {{k}} nearest reference photos in that space vote for their identity, and closer neighbours count for more. The winning share of the vote is the raw score.",
+      "p2_other": "Every photo is then described by its coordinates along those directions instead of by raw pixels. To recognise a photo, the {{k}} nearest reference photos in that space vote for their identity, and closer neighbours count for more. The winning share of the vote is the raw score.",
+      "p3": "PCA keeps whatever varies most, and in face photos that is often lighting rather than identity. The figures below show what that costs in accuracy."
+    },
+    "how_lda": {
+      "p1": "LDA (linear discriminant analysis, the \"fisherfaces\" method) is a second step applied after PCA. PCA does not know who is in each photo; LDA does. It looks for directions that push photos of different people apart while pulling photos of the same person together.",
+      "p2_one": "LDA can produce at most one direction fewer than the number of identities: {{components}}. The same {{k}}-neighbour weighted vote then runs in that smaller space.",
+      "p2_other": "LDA can produce at most one direction fewer than the number of identities: {{components}}. The same {{k}}-neighbour weighted vote then runs in that smaller space.",
+      "component": "{{count}} for the {{identities}} of the {{set}}",
+      "adds": "on the {{set}} it adds {{points}} percentage points against PCA alone",
+      "loses": "on the {{set}} it loses {{points}} percentage points against PCA alone",
+      "p3": "Measured effect: {{gaps}}. LDA needs clean, consistent photos of each person to find good directions, and it can overfit when the photos vary a lot."
+    },
+    "preprocessing": {
+      "detectionOn": "For an uploaded photo, the engine first looks for the largest frontal face and crops to it when automatic cropping is on. If no face is found, the whole photo is used.",
+      "detectionOff": "The engine reports that its face detector is not available on this machine, so an uploaded photo is not cropped: the whole photo is resized and compared. Upload a tight, frontal face crop for a fair comparison.",
+      "detectionUnknown": "For an uploaded photo, the engine crops to the largest frontal face when its face detector is available and automatic cropping is on. Otherwise the whole photo is used. I could not confirm whether the detector is available right now.",
+      "p1": "Every photo, reference or submitted, goes through the same steps before any algorithm sees it. It is converted to grayscale and resized to {{size}} x {{size}} pixels.",
+      "p2": "For the two PCA-based algorithms the pixel values are scaled to the range 0 to 1 and laid out as one list of {{features}} numbers. LBPH receives the same {{size}} x {{size}} image as a grid, because it needs to know which pixels are neighbours.",
+      "identifyPage": "The Identify page shows the exact image the algorithms received, so the operator can see what was compared.",
+      "caption": "Prepared image",
+      "size": "Width and height",
+      "values": "Values per photo",
+      "channels": "Colour channels",
+      "grayscale": "grayscale"
+    },
+    "log_summary": {
+      "splitMatch": "{{n}} ended as a match",
+      "splitReview": "{{n}} need review",
+      "splitNoMatch": "{{n}} have no reliable match",
+      "holds": "The log holds {{recognitions}}: {{split}}. Each algorithm that runs on a photo counts as one recognition.",
+      "meanConfidence": "Mean confidence is {{value}}.",
+      "verified": "The true identity is known for {{verified}} of them (held-out photos), and {{correct}} were named correctly: a verified accuracy of {{accuracy}}.",
+      "notVerified": "None of them has a known true identity (all were uploads), so accuracy cannot be verified from the log.",
+      "caption": "Recognition log",
+      "recognitions": "Recognitions",
+      "meanConfidenceLabel": "Mean confidence",
+      "verifiedAccuracy": "Verified accuracy",
+      "verifiedNote": "{{n}} verified",
+      "meanDuration": "Mean duration",
+      "splitCaption": "Verdict split, number of recognitions",
+      "byAlgorithm": "By algorithm",
+      "algorithm": "Algorithm",
+      "notVerifiedCell": "not verified"
+    },
+    "top_identities": {
+      "caption": "Most frequently returned identities",
+      "detail": "{{matches}} · {{set}}",
+      "text": "The identity returned most often is {{name}}, matched {{times}} out of {{total}}. A frequent match is not necessarily a correct one: the count includes every answer the algorithms gave, right or wrong."
+    },
+    "speed": {
+      "measured": "From the recognition log, matching one photo takes {{list}} on average, measured over {{recognitions}}. This is the time spent in the algorithm on this machine and excludes upload and face detection.",
+      "item": "{{time}} with {{model}}",
+      "none": "No recognition has been logged yet, so there is no measured matching time. Run a match on the Identify page and ask again.",
+      "training": "Training is a one-off cost paid when the service starts. LBPH compares a photo with every reference photo, so its matching time grows with the size of the gallery; the PCA-based algorithms search a much smaller space.",
+      "barsCaption": "Mean time per recognition",
+      "tableCaption": "Training time at service start, seconds",
+      "algorithm": "Algorithm",
+      "seconds": "{{value}} s",
+      "notAvailable": "n/a"
+    },
+    "operations": {
+      "density": "{{value}} people/m²",
+      "zone": "Zone",
+      "site": "Site",
+      "peoplePerM2": "People/m²",
+      "ofCapacity": "Of capacity",
+      "status": "Status"
+    },
+    "busiest_zone": {
+      "text": "In the simulation, the densest zone right now is {{zone}} ({{site}}) at {{density}}, with {{people}} against a safe capacity of {{capacity}} ({{load}}). Its head count is {{direction}} over the last 15 minutes. The critical threshold is {{critical}} people/m².",
+      "rising": "rising by about {{people}}",
+      "falling": "falling by about {{people}}",
+      "steady": "steady",
+      "caption": "Densest zones"
+    },
+    "zone_status": {
+      "text": "In the simulation, of {{zones}}: {{critical}}, {{elevated}}. A zone is elevated from {{elevatedLimit}} people/m² and critical from {{criticalLimit}} people/m².",
+      "critical_one": "{{count}} critical ({{zones}})",
+      "critical_other": "{{count}} critical ({{zones}})",
+      "noneCritical": "none critical",
+      "elevated_one": "{{count}} elevated ({{zones}})",
+      "elevated_other": "{{count}} elevated ({{zones}})",
+      "noneElevated": "none elevated",
+      "allNormal": "All zones are currently within normal density.",
+      "caption": "Zones above normal density"
+    },
+    "checkpoints": {
+      "text_one": "In the simulation, {{online}} of {{count}} recognition checkpoint are online.",
+      "text_other": "In the simulation, {{online}} of {{count}} recognition checkpoints are online.",
+      "down": "{{id}} {{name}} is {{status}} (runs {{model}})",
+      "downList": "{{list}}.",
+      "noneDown": "None is offline or degraded.",
+      "tableNote": "The table lists the algorithm each gate runs and its current throughput.",
+      "caption": "Recognition checkpoints",
+      "id": "Id",
+      "gate": "Gate",
+      "zone": "Zone",
+      "algorithm": "Algorithm",
+      "throughput": "Faces/min",
+      "status": "Status"
+    },
+    "alerts": {
+      "summary_one": "In the simulation there is 1 unresolved alert: {{open}} open and {{acknowledged}} acknowledged.",
+      "summary_other": "In the simulation there are {{count}} unresolved alerts: {{open}} open and {{acknowledged}} acknowledged.",
+      "critical_one": "{{count}} of them is critical.",
+      "critical_other": "{{count}} of them are critical.",
+      "latest_one": "The most recent, raised {{count}} minute ago, is \"{{title}}\".",
+      "latest_other": "The most recent, raised {{count}} minutes ago, is \"{{title}}\".",
+      "none_one": "In the simulation there are no unresolved alerts. {{count}} alert was raised and resolved earlier.",
+      "none_other": "In the simulation there are no unresolved alerts. {{count}} alerts were raised and resolved earlier.",
+      "caption": "Unresolved alerts",
+      "id": "Id",
+      "alert": "Alert",
+      "zone": "Zone",
+      "severity": "Severity",
+      "age": "Age",
+      "minutes": "{{count}} min"
+    },
+    "peak_hour": {
+      "text": "In the simulated day, the peak hour is {{hour}}, with {{entries}} and {{screened}} screened. Peak density in that hour reached {{density}} people/m². The quietest hour is {{quietHour}} with {{quietEntries}}.",
+      "caption": "Entries per hour"
+    },
+    "pilgrims_on_site": {
+      "text_one": "In the simulation, {{pilgrims}} pilgrim is on site across {{zones}}. Most are in {{site}} ({{siteCount}}). This is a head count from simulated zone sensors, not a count of recognised faces.",
+      "text_other": "In the simulation, {{pilgrims}} pilgrims are on site across {{zones}}. Most are in {{site}} ({{siteCount}}). This is a head count from simulated zone sensors, not a count of recognised faces.",
+      "caption": "Head count by site"
+    },
+    "screened_today": {
+      "text": "In the simulated day, checkpoints screened {{faces}}: {{matched}} matched ({{share}}), {{review}} sent to manual review and {{noMatch}} with no reliable match. These are simulated gate figures. For real results from the recognition engine, ask how many recognitions have been run so far.",
+      "caption": "Checkpoint screenings by verdict"
+    }
+  }
+}

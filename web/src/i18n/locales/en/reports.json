@@ -1,0 +1,371 @@
+{
+  "page": {
+    "description": "Build a report from the recognition log, the held-out evaluation or the simulated control center, check it on the page, then export it as a PDF with the same figures.",
+    "settings": "Report settings",
+    "preview": "Preview",
+    "arabicPdfNote": "The Arabic PDF is an image of this preview: its text cannot be selected or searched.",
+    "export": {
+      "idle": "Export PDF",
+      "busy": "Writing PDF",
+      "done": "PDF exported",
+      "doneDescription_one": "{{fileName}}, {{count}} page",
+      "doneDescription_other": "{{fileName}}, {{count}} pages",
+      "failed": "The PDF could not be created",
+      "unknownError": "Unknown error while writing the file.",
+      "noSheet": "The report preview is not on the page."
+    }
+  },
+  "types": {
+    "heading": "Report",
+    "ariaLabel": "Report type",
+    "source": {
+      "none": "Real data",
+      "all": "Simulated",
+      "part": "Real and simulated"
+    },
+    "recognition": {
+      "title": "Recognition activity",
+      "description": "Every recognition in the log: verdicts, confidence, verified accuracy."
+    },
+    "evaluation": {
+      "title": "Algorithm evaluation",
+      "description": "Held-out accuracy of the three algorithms on one reference set."
+    },
+    "crowd": {
+      "title": "Crowd operations",
+      "description": "Zones, checkpoints and alerts from the control center."
+    },
+    "brief": {
+      "title": "Daily brief",
+      "description": "Key figures of the three reports on one or two pages."
+    }
+  },
+  "filters": {
+    "heading": "Filters",
+    "none": "This report has no filters. It prints the current simulated snapshot of the control center.",
+    "allSets": "All reference sets",
+    "allAlgorithms": "All algorithms",
+    "evaluationSet": "Reference set to evaluate",
+    "setFailed": "{{set}} (failed)",
+    "setPreparing": "{{set}} (preparing)",
+    "briefNote": "The recognition part of the brief always covers the whole log."
+  },
+  "batch": {
+    "heading": "Run a screening batch",
+    "description": "Screens random held-out photos with the real algorithms and logs every result. The identity of each photo is known, so these entries count towards verified accuracy.",
+    "allThree": "All three algorithms",
+    "photosToScreen": "Photos to screen",
+    "unreachable": "The recognition service is not reachable, so a batch cannot be run. Retrying automatically.",
+    "setFailed": "{{set}} failed to load: {{error}}. Choose the other reference set.",
+    "noMessage": "no message",
+    "progress": "Preparation progress",
+    "preparing": "This reference set is still being prepared. Batches are available when it is ready.",
+    "run_one": "Screen {{count}} photo",
+    "run_other": "Screen {{count}} photos",
+    "running_one": "Screening {{count}} photo",
+    "running_other": "Screening {{count}} photos",
+    "failed": "The batch did not run: {{error}}",
+    "unknownError": "unknown error",
+    "selectedSet": "the selected reference set",
+    "toastTitle_one": "Screened {{formatted}} photo",
+    "toastTitle_other": "Screened {{formatted}} photos",
+    "toastDescription_one": "{{formatted}} recognition was added to the log.",
+    "toastDescription_other": "{{formatted}} recognitions were added to the log.",
+    "last_one": "Last batch: {{formatted}} held-out photo from {{set}}, finished in {{seconds}} s. Accuracy per algorithm:",
+    "last_other": "Last batch: {{formatted}} held-out photos from {{set}}, finished in {{seconds}} s. Accuracy per algorithm:",
+    "rowSummary": "{{correct}} of {{screened}} correct, mean confidence {{confidence}}",
+    "verdict": {
+      "match": "Match {{value}}",
+      "review": "Review {{value}}",
+      "no_match": "No match {{value}}"
+    }
+  },
+  "log": {
+    "heading": "Recognition log",
+    "sizeError": "The log size could not be read.",
+    "reading": "Reading the log.",
+    "empty": "The log is empty.",
+    "size_one": "{{formatted}} recognition logged. The service keeps the latest 2,000.",
+    "size_other": "{{formatted}} recognitions logged. The service keeps the latest 2,000.",
+    "clear": "Clear recognition log",
+    "confirmTitle": "Clear the recognition log?",
+    "confirmDescription_one": "This deletes the {{formatted}} logged recognition on the recognition service for every page of the platform. Reports built from the log will be empty until new recognitions are recorded. It cannot be undone.",
+    "confirmDescription_other": "This deletes all {{formatted}} logged recognitions on the recognition service for every page of the platform. Reports built from the log will be empty until new recognitions are recorded. It cannot be undone.",
+    "notCleared": "The log was not cleared: {{error}}",
+    "unknownError": "unknown error",
+    "keep": "Keep the log",
+    "confirm": "Clear log",
+    "clearing": "Clearing",
+    "cleared": "Recognition log cleared"
+  },
+  "errors": {
+    "log": "The recognition log could not be loaded.",
+    "sets": "The reference sets could not be loaded.",
+    "evaluation": "The evaluation could not be loaded.",
+    "evaluationRequest": "the evaluation request failed",
+    "preparing": "The reference set is still being prepared. Try again when it is ready."
+  },
+  "states": {
+    "loading": "Preparing the report",
+    "errorTitle": "This report could not be prepared",
+    "retry": "Try again",
+    "emptyTitle": "The recognition log is empty",
+    "emptyBody": "This report is built from logged recognitions and there are none yet. Screen a batch of held-out photos to record up to 300 recognitions per algorithm at once, or identify a single photo on the Identify page.",
+    "goToBatch": "Go to the screening batch",
+    "openIdentify": "Open the Identify page",
+    "setFailedTitle": "{{set}} failed to load",
+    "setFailedNoMessage": "The recognition service reported an error without a message.",
+    "setFailedHint": "Choose the other reference set in the filters, or restart the recognition service.",
+    "setPreparingTitle": "{{set}} is being prepared",
+    "setPreparingBody": "The algorithms for this reference set are still being trained, so there is no evaluation to report yet. The larger set takes several minutes after the service starts. This page updates on its own.",
+    "progress": "Preparation progress"
+  },
+  "sheet": {
+    "logoAlt": "{{name}} logo",
+    "logoSlot": "Reserved space for the logo",
+    "generated": "Generated",
+    "allSimulated": "Nothing in this report comes from a live system.",
+    "partSimulated": "Sections with this mark do not come from a live system.",
+    "generatedBy": "Generated by {{name}}",
+    "previewNote": "Preview. The PDF is paginated to A4 portrait.",
+    "barLength": "Bar length: {{unit}}.",
+    "barHeight": "Bar height: {{unit}}.",
+    "barItem": "{{label}}: {{display}}",
+    "listSeparator": "; ",
+    "value": "Value"
+  },
+  "format": {
+    "na": "n/a",
+    "seconds": "{{value}} s",
+    "minutes": "{{value}} min",
+    "ofTotal": "{{part}} of {{total}}",
+    "density": "{{value}} people/m2"
+  },
+  "source": {
+    "upload": "Uploaded photo",
+    "held_out": "Held-out photo",
+    "batch": "Screening batch"
+  },
+  "recognition": {
+    "summary": "Recognitions recorded by the platform, taken from the recognition log.",
+    "period_one": "Covers {{formatted}} recognition logged between {{first}} and {{last}}.",
+    "period_other": "Covers {{formatted}} recognitions logged between {{first}} and {{last}}.",
+    "periodNone": "No recognitions match the selected filters.",
+    "coverage": "Filtered figures are computed from the {{loaded}} most recent of {{total}} log entries.",
+    "figures": {
+      "recognitions": "Recognitions",
+      "recognitionsNote": "One per photo and algorithm",
+      "meanConfidence": "Mean confidence",
+      "meanConfidenceNote": "Calibrated probability the top match is correct",
+      "meanDuration": "Mean duration",
+      "meanDurationNote": "Per recognition, one algorithm",
+      "verifiedAccuracy": "Verified accuracy",
+      "verifiedNote": "{{correct}} of {{verified}} with known identity were correct",
+      "verifiedNone": "No entries with a known identity"
+    },
+    "verdictSplit": "Verdict split",
+    "verdictUnit": "recognitions",
+    "barDisplay": "{{value}} ({{share}})",
+    "verifiedCell": "{{accuracy}} ({{correct}}/{{verified}})",
+    "columns": {
+      "recognitions": "Recognitions",
+      "match": "Match",
+      "review": "Review",
+      "noMatch": "No match",
+      "meanConfidence": "Mean confidence",
+      "meanDuration": "Mean duration",
+      "verifiedAccuracy": "Verified accuracy",
+      "source": "Source",
+      "share": "Share",
+      "identity": "Identity",
+      "timesReturned": "Times returned",
+      "time": "Time",
+      "returnedIdentity": "Returned identity",
+      "confidence": "Confidence",
+      "verdict": "Verdict",
+      "check": "Check",
+      "duration": "Duration"
+    },
+    "check": {
+      "unknown": "Unknown",
+      "correct": "Correct",
+      "wrong": "Wrong"
+    },
+    "sections": {
+      "summary": "Summary",
+      "byAlgorithm": "By algorithm",
+      "bySet": "By reference set",
+      "bySource": "By source",
+      "topIdentities": "Most returned identities",
+      "latest_one": "Latest {{formatted}} recognition",
+      "latest_other": "Latest {{formatted}} recognitions"
+    },
+    "empty": {
+      "byAlgorithm": "No recognitions for any algorithm.",
+      "bySet": "No recognitions for any reference set.",
+      "bySource": "No recognitions.",
+      "topIdentities": "No identities returned yet.",
+      "latest": "No log entries match the selected filters."
+    },
+    "notes": {
+      "uploads": "Uploaded photos have no known identity, so they never count towards verified accuracy.",
+      "nearest": "The algorithms always return the nearest enrolled identity, including for a person who is not enrolled. A name in this table is the returned identity, not proof of who was in the photo."
+    }
+  },
+  "evaluation": {
+    "summary": "Held-out accuracy of PCA + KNN, PCA + LDA + KNN and LBPH on one reference set.",
+    "heldOutAccuracy": "Held-out accuracy",
+    "accuracyUnit": "share of held-out photos identified correctly",
+    "accuracyDisplay": "{{accuracy}} ({{correct}} of {{total}})",
+    "setIntro": "{{label}}. {{description}}",
+    "figures": {
+      "identities": "Enrolled identities",
+      "referencePhotos": "Reference photos",
+      "referencePhotosNote": "Used to train the algorithms",
+      "heldOutPhotos": "Held-out photos",
+      "heldOutPhotosNote": "Never seen in training",
+      "bestAccuracy": "Best accuracy"
+    },
+    "columns": {
+      "verdictBand": "Verdict band",
+      "heldOutPhotos": "Held-out photos",
+      "shareOfPhotos": "Share of photos",
+      "accuracyInBand": "Accuracy inside band",
+      "correct": "Correct",
+      "accuracy": "Accuracy",
+      "meanConfidence": "Mean confidence",
+      "rawScore": "Raw score",
+      "trainingTime": "Training time",
+      "identity": "Identity",
+      "meanOfThree": "Mean of the three",
+      "trueIdentity": "True identity",
+      "returnedAs": "Returned as"
+    },
+    "rawHigher": "{{metric}} (higher is better)",
+    "rawLower": "{{metric}} (lower is better)",
+    "sections": {
+      "set": "Reference set",
+      "accuracy": "Accuracy by algorithm",
+      "bands": "Verdict bands",
+      "hardest": "Hardest identities",
+      "confusions": "Top confusions",
+      "method": "Method"
+    },
+    "empty": {
+      "bands": "No verdict bands were returned.",
+      "algorithms": "No algorithms were evaluated.",
+      "identities": "No per-identity results were returned.",
+      "confusions": "No confusions were recorded."
+    },
+    "notes": {
+      "bands": "Confidence of 80% or more is a match, 50% to 80% needs review, below 50% is no reliable match. Accuracy inside a band is the share of held-out photos in that band whose returned identity was correct.",
+      "hardest": "The ten identities with the lowest accuracy averaged over the three algorithms.",
+      "confusions": "Up to five most frequent wrong pairs per algorithm.",
+      "split": "Photos are split {{reference}}/{{heldOut}} into reference and held-out sets, stratified by identity, with random_state {{seed}}. The algorithms are trained on the reference photos only and scored on the held-out photos.",
+      "calibration": "Confidence is an isotonic calibration of each raw score, fitted on the held-out split. Because the calibration and the accuracy figures use the same photos, confidence on new photos may be somewhat optimistic.",
+      "nearest": "Every algorithm returns the nearest enrolled identity for any face, including a person who is not enrolled. These figures describe enrolled people only."
+    }
+  },
+  "crowd": {
+    "summary": "Zone occupancy, checkpoint throughput and alerts. Simulated data for the proof of concept.",
+    "filterSource": "Source",
+    "filterSourceValue": "Simulated operations data",
+    "figures": {
+      "pilgrims": "Pilgrims on site",
+      "pilgrimsNote": "Head count across all zones",
+      "screened": "Faces screened today",
+      "screenedNote": "At recognition checkpoints",
+      "matched": "Matched",
+      "matchedNote": "{{review}} sent to review, {{noMatch}} no reliable match",
+      "checkpointsOnline": "Checkpoints online",
+      "openAlerts": "Open alerts",
+      "openAlertsNote": "Open or acknowledged",
+      "zonesAbove": "Zones above threshold",
+      "zonesAboveNote": "{{critical}} critical, {{elevated}} elevated",
+      "peakHour": "Peak hour",
+      "peakHourNote": "{{entries}} entries, {{exits}} exits",
+      "peakDensity": "Peak density",
+      "peakDensityNote": "Highest in any zone during the peak hour"
+    },
+    "columns": {
+      "zone": "Zone",
+      "site": "Site",
+      "occupancy": "Occupancy",
+      "capacity": "Safe capacity",
+      "load": "Load",
+      "density": "Density, people/m2",
+      "change": "Change in 15 min",
+      "status": "Status",
+      "alert": "Alert",
+      "age": "Age",
+      "severity": "Severity",
+      "what": "What happened",
+      "gate": "Gate",
+      "location": "Location",
+      "lanes": "Lanes",
+      "facesPerMin": "Faces per min",
+      "screenedToday": "Screened today",
+      "matchShare": "Match share",
+      "reviewQueue": "Review queue",
+      "medianLatency": "Median latency"
+    },
+    "zoneStatus": {
+      "normal": "Normal",
+      "elevated": "Elevated",
+      "critical": "Critical"
+    },
+    "checkpointStatus": {
+      "online": "Online",
+      "degraded": "Degraded",
+      "offline": "Offline"
+    },
+    "severity": {
+      "info": "Info",
+      "warning": "Warning",
+      "critical": "Critical"
+    },
+    "alertStatus": {
+      "open": "Open",
+      "acknowledged": "Acknowledged",
+      "resolved": "Resolved"
+    },
+    "sections": {
+      "totals": "Site totals",
+      "flow": "Hourly flow",
+      "zones": "Zones",
+      "checkpoints": "Recognition checkpoints",
+      "alerts": "Alerts"
+    },
+    "entriesPerHour": "Entries per hour",
+    "flowUnit": "people entering per hour, 00:00 to 23:00",
+    "peakNote": "The peak hour is {{hour}} with {{entries}} entries and {{screened}} faces screened.",
+    "thresholds": "Elevated from 3.0 people/m2, critical from 4.5 people/m2.",
+    "empty": {
+      "zones": "No zones.",
+      "alerts": "No alerts.",
+      "checkpoints": "No checkpoints."
+    }
+  },
+  "brief": {
+    "summary": "Key figures for recognition, algorithm accuracy and crowd operations. The crowd part is simulated.",
+    "logEmpty": "The recognition log is empty. Run a screening batch or identify a photo to record recognitions.",
+    "selectedSet": "the selected reference set",
+    "accuracyOn": "Algorithm accuracy on {{set}}",
+    "bestBands": "Verdict bands of {{model}}, the most accurate algorithm on this set ({{accuracy}} on held-out photos):",
+    "nearest": "Every algorithm returns the nearest enrolled identity, including for a person who is not enrolled.",
+    "unknownError": "unknown error",
+    "waiting": "waiting to start",
+    "noFigures": {
+      "setError": "No evaluation figures: the reference set could not be loaded ({{error}}).",
+      "evaluationError": "No evaluation figures: the reference set was loaded but its evaluation could not be read ({{error}}).",
+      "preparing": "No evaluation figures: the reference set is still being prepared ({{stage}}, {{progress}}).",
+      "unavailable": "No evaluation figures: the reference set is not available."
+    },
+    "filterLog": "Recognition log",
+    "filterLogValue": "All reference sets, all algorithms",
+    "filterSet": "Evaluated set",
+    "noLoadedZones": "No zone is above the elevated threshold.",
+    "zonesAbove": "Zones above 3.0 people/m2",
+    "openAlerts": "Open and acknowledged alerts"
+  }
+}

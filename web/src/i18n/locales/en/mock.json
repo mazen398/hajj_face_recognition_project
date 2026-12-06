@@ -1,0 +1,99 @@
+{
+  "sites": {
+    "Makkah": "Makkah",
+    "Mina": "Mina",
+    "Arafat": "Arafat",
+    "Muzdalifah": "Muzdalifah"
+  },
+  "zones": {
+    "mataf": "Mataf",
+    "masaa": "Mas'a",
+    "king-abdulaziz-gate": "King Abdulaziz Gate",
+    "jamarat": "Jamarat Bridge",
+    "mina-camps": "Mina camps",
+    "mina-station": "Mina 3 station",
+    "muzdalifah": "Muzdalifah",
+    "arafat": "Arafat plain",
+    "namirah": "Namirah Mosque"
+  },
+  "checkpoints": {
+    "CP-01": "Haram north plaza",
+    "CP-02": "King Abdulaziz Gate",
+    "CP-03": "Mas'a east entry",
+    "CP-04": "Jamarat level 1",
+    "CP-05": "Jamarat level 3",
+    "CP-06": "Mina 3 station hall",
+    "CP-07": "Mina camp sector 4",
+    "CP-08": "Muzdalifah bus bay",
+    "CP-09": "Arafat west road",
+    "CP-10": "Namirah forecourt"
+  },
+  "alerts": {
+    "AL-2291": {
+      "title": "Density on Jamarat level 1 nearing the {{limit}} people/m² critical limit",
+      "detail_one": "Inflow exceeds outflow by {{surplus}} people per minute. Hold groups at the Mina 3 approach for {{count}} minute.",
+      "detail_other": "Inflow exceeds outflow by {{surplus}} people per minute. Hold groups at the Mina 3 approach for {{count}} minutes."
+    },
+    "AL-2290": {
+      "title": "{{checkpoint}} match rate fell to {{rate}}%",
+      "detail": "The gate runs {{model}}, the weakest of the three algorithms. Switch the gate to {{alternative}} or add a manual desk."
+    },
+    "AL-2289": {
+      "title": "Mataf at {{share}}% of safe capacity",
+      "detail": "Ground level is full. Direct arrivals to the first-floor ring."
+    },
+    "AL-2288": {
+      "title": "{{checkpoint}} offline",
+      "detail_one": "No heartbeat from the Arafat west road checkpoint for {{count}} minute. Field team dispatched.",
+      "detail_other": "No heartbeat from the Arafat west road checkpoint for {{count}} minutes. Field team dispatched."
+    },
+    "AL-2287": {
+      "title": "Review queue cleared at {{checkpoint}}",
+      "detail_one": "{{count}} low-confidence screening was resolved by the manual desk.",
+      "detail_other": "{{count}} low-confidence screenings were resolved by the manual desk."
+    },
+    "AL-2286": {
+      "title": "Unaccompanied elderly pilgrim identified",
+      "detail": "Matched at {{checkpoint}} with {{confidence}}% confidence and escorted to camp sector {{sector}} by the field team."
+    },
+    "AL-2285": {
+      "title": "Mina 3 station back to normal flow",
+      "detail": "Platform density dropped below {{limit}} people/m² after two extra departures."
+    },
+    "AL-2284": {
+      "title": "Spike in no-match results at {{checkpoint}}",
+      "detail": "Strong backlight during sunset lowered match confidence. Lane lighting was adjusted."
+    }
+  },
+  "pilgrim": {
+    "campaigns": {
+      "alRahma": "Al-Rahma Campaign",
+      "darAlSalam": "Dar Al-Salam Group",
+      "alNoor": "Al-Noor Hajj Services",
+      "taibah": "Taibah Pilgrims",
+      "alSafa": "Al-Safa Caravan",
+      "zamzam": "Zamzam Guests"
+    },
+    "camp": "Mina sector {{sector}}, tent {{tent}}",
+    "mobility": {
+      "Independent": "Independent",
+      "Assisted": "Assisted",
+      "Wheelchair": "Wheelchair"
+    }
+  },
+  "ui": {
+    "close": "Close",
+    "sidebar": {
+      "title": "Sidebar",
+      "description": "Displays the mobile sidebar.",
+      "toggle": "Toggle Sidebar"
+    },
+    "stepper": {
+      "back": "Back",
+      "continue": "Continue",
+      "complete": "Complete",
+      "step": "Step {{number}}",
+      "stepTitled": "Step {{number}}: {{title}}"
+    }
+  }
+}

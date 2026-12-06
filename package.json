@@ -1,0 +1,12 @@
+{
+  "name": "hajj-identity-platform",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run dev.ts",
+    "api": "bun run dev.ts --api-only",
+    "web": "bun run --cwd web dev",
+    "build": "bun run --cwd web build",
+    "setup": "bun run setup.ts"
+  }
+}

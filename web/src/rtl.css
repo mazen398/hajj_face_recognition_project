@@ -1,0 +1,37 @@
+/* Arabic / right-to-left rules. Imported at the end of index.css. */
+
+[dir='rtl'] {
+  /* Plex Sans has no Arabic glyphs: Arabic text uses Plex Sans Arabic everywhere */
+  --font-sans: 'IBM Plex Sans Arabic', 'IBM Plex Sans Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'IBM Plex Sans Arabic', 'IBM Plex Sans Variable', sans-serif;
+  --font-mono: 'IBM Plex Sans Arabic', 'IBM Plex Sans Variable', sans-serif;
+}
+
+/* Letter-spacing breaks the joins between Arabic letters, and Arabic has no capitals */
+[dir='rtl'] *:not([dir='ltr'], [dir='ltr'] *) {
+  letter-spacing: 0 !important;
+}
+
+[dir='rtl'] .eyebrow {
+  font-size: 0.75rem;
+}
+
+/* Latin islands inside an Arabic page (ids, file names, code) keep the Latin faces.
+   Mark them with dir="ltr". */
+[dir='rtl'] [dir='ltr'] {
+  --font-sans: 'IBM Plex Sans Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'IBM Plex Sans Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Sans Variable', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Arabic labels placed back inside a Latin island (e.g. on the left-to-right site map) */
+[dir='rtl'] [dir='ltr'] [dir='rtl'] {
+  --font-sans: 'IBM Plex Sans Arabic', 'IBM Plex Sans Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'IBM Plex Sans Arabic', 'IBM Plex Sans Variable', sans-serif;
+  --font-mono: 'IBM Plex Sans Arabic', 'IBM Plex Sans Variable', sans-serif;
+}
+
+/* Mirror directional icons (arrows, chevrons) in right-to-left layouts: className="rtl-flip" */
+[dir='rtl'] .rtl-flip {
+  transform: scaleX(-1);
+}
